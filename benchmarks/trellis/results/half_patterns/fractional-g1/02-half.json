@@ -1,0 +1,89 @@
+{
+  "cases": {
+    "0": {
+      "1.5-mul1": {
+        "indices": "0e38433c4a05dc3c376be70a0c5d22be04d1e9add5ebfd9d16307411e09ba64e",
+        "values": "5f6a443baafc239bd3010c94405891b5238144acbb1e93e33a0a6e14db44bc0c"
+      },
+      "2.5-mul1": {
+        "indices": "5d35bc579cca07dc19e8d2926cabea9c031b76250dbbd159ec8b45cd9f9c736b",
+        "values": "4ac9aa900eca68bd1c3e09c18b2a97da8449b86c951b738197dd1c6aafe06287"
+      },
+      "3.5-mul1": {
+        "indices": "d0d463f1e20b7edc10029c13f8707741b7cf9f4cd0790a9a161ae97d863f565d",
+        "values": "dde8f3c081586b5d5ec464273a4b9c0d17497e8f15905be83f3fe8e13310e86c"
+      },
+      "input": "87ec8f4fecf7397dde9f2c2e10e5c8724dd440d1c513bcb22d6bf0a17dfdb9d6"
+    },
+    "127": {
+      "1.5-mul1": {
+        "indices": "93cb0dab35aed06994bd93d954c78168af40bb10b5f74472d3c3206f8509448c",
+        "values": "4a9c3213e24c3a529baa284d8cb2d2027f1fd0c7ae78219ff49890711693a31b"
+      },
+      "2.5-mul1": {
+        "indices": "62720240ce923b43b26d784ec0ffc3381d86b65466da946871c8f3cb526646f6",
+        "values": "8dd708f3b9f95fc0c1715c59ee427cf7cf394511d837f70427997c94c8e18c5a"
+      },
+      "3.5-mul1": {
+        "indices": "6e34aa23ee96e628dcad8fb728b28298f2f6bc2af9a1afa4dfa22e06f47531e8",
+        "values": "ac11248c552b86169e95ebbda3f323cb15f0713d10745919646ad6cb354ad452"
+      },
+      "input": "f41979ad5ac8df0453eff659bf297bd6699af7bee8f789c3ea32dc0f61a4c375"
+    },
+    "128": {
+      "1.5-mul1": {
+        "indices": "3942c0bc6ce8d5a77b5f012d71c0705506f58e30129777ba78071703ff990abc",
+        "values": "19e088138f47cf9653fe074280a1ae0a50b940451c1f968d89e0a41496c0b850"
+      },
+      "2.5-mul1": {
+        "indices": "7bc69cf90d862bbc283351cc19679f1da4d51601fd8945289f1ce7fc1a5bd14b",
+        "values": "474715984671d0d7a623695266db5853ac4b4d6cb72041e65572e7110facc8b0"
+      },
+      "3.5-mul1": {
+        "indices": "a5531b5d18ef9db6a3257c894c25a2ba026ab996667a99217fab728630f9901c",
+        "values": "fc689fa73ddfc851731e56af0b82bf5ed26da1d44d7aa6f801f088b1b4b5d04b"
+      },
+      "input": "6728586eee6688e16eb70b02c44134926afb5c70b1cfa98124f43a9a590d8c04"
+    },
+    "255": {
+      "1.5-mul1": {
+        "indices": "e179038476d870146510c9acc94def4679cd369eefe09a291924489ebccdf428",
+        "values": "ce5f79110637a3c191b9333332e85a1ef311ac5bf3cc3c878780165a914c7979"
+      },
+      "2.5-mul1": {
+        "indices": "a15383edec8008cf5fca57b3b8e4154516104f34ef439dbd8fc91590504abdfc",
+        "values": "8c55d37245ee90f5a5ef10c5606ff4a3ac15d3e8e8157cde3a2ff936b7d590a4"
+      },
+      "3.5-mul1": {
+        "indices": "1cb0a635012270a5ec4e4d5c8d15fa866ab959391ce21d50a3243f3b29ec1316",
+        "values": "7b76d0f44c6fd515cca1419cdb2ced13e7808fb67f9950d92a613561cb2f61aa"
+      },
+      "input": "fed7251c8d3e74c6dac4bf8b755e0b86613fce001ddec9fb28b02ceed45d1171"
+    },
+    "constant": {
+      "1.5-mul1": {
+        "indices": "0578f333497bc0e5441ea8bc91fb3d2a3934a4506c117832b484e7781a67a3cc",
+        "values": "8955975f06cce8403cf4093bfd06fe8b7fa3ed55c51c5d7a038727e8a408d1c4"
+      },
+      "2.5-mul1": {
+        "indices": "c1fca6012ffb636ad5b773b6ebeff3879f4b0dcfebf7f067d06d58c192a1fcf9",
+        "values": "24fccd08b3a0ab7e379738abd63b82ab3b3bb183f45fdcfe2ba3e61f0c93a7b6"
+      },
+      "3.5-mul1": {
+        "indices": "0d73a2085fd4461199554a2ea045e471e680a4f636d37d0c2a78ba4f7235e26b",
+        "values": "75377a77c70206c188e305ecd1ad53ea7a51541271e70b7a9abe6ff810ecf862"
+      },
+      "input": "5eb5dbcd6efd68d8c02e10dae20c156e4d5afccad5b24d5421bb7aa65bfef93f"
+    }
+  },
+  "environment": {
+    "arch": "gfx1201",
+    "cuda": null,
+    "device": "AMD Radeon AI PRO R9700",
+    "extension": "c0547d894722b50e971822de061776a9da28207fe9626ce798b0c674d1978df6",
+    "hip": "7.15.26333",
+    "override": null,
+    "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+    "torch": "2.11.0+rocm10.0.0"
+  }
+}

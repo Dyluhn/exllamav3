@@ -1,0 +1,4744 @@
+{
+  "lm_head.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "87ad86f12c7d05e215beaf997985ca90fe720b9cb1d4ea0ca7f55a322e55e380"
+  ],
+  "lm_head.svh": [
+    "torch.float16",
+    [
+      151936
+    ],
+    "23c80925340e1c2591973da3461458fb03fb9585c6ff8b39699c3d7621554e41"
+  ],
+  "lm_head.trellis": [
+    "torch.int16",
+    [
+      56,
+      9496,
+      96
+    ],
+    "385884b3e59b1f3620bda51bc6feb09f14b85ee8b64d008bd560f87cd8f9bbe5"
+  ],
+  "model.embed_tokens.weight": [
+    "torch.bfloat16",
+    [
+      151936,
+      896
+    ],
+    "c6edb6a2393ed5e4744692ae85d6b2eba17e1cbc044fcbad5bd8b3b75356c322"
+  ],
+  "model.layers.0.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "ae3323f8a893f231da4dd8b6ab41ba9711f590ec5999e50f05f5262b0a297659"
+  ],
+  "model.layers.0.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "d2df192d27f38c553d555b13760500aba708e4d2686b499cb04161519edbe9e4"
+  ],
+  "model.layers.0.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "cc175b784840a28d93f4660a8fa78c7c2dd2ea49ce83fd95753dee9b59016b99"
+  ],
+  "model.layers.0.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "fa51c56bea74aca0bd3e637c709333517af7b18c33668bffa201bfb8d709b0c2"
+  ],
+  "model.layers.0.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "95281fb85ada9c3801c21da94b095c6edd79c01f591d8efe4255bd409de69ac9"
+  ],
+  "model.layers.0.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "3e829a2636985538dd60e4076c65b756c27f2a99b21c8f0c4662ecf5b21f8918"
+  ],
+  "model.layers.0.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "8c68489ba5d708bbf0d4ba54cfc560d1001861118030b996d54795e5b1f0cab2"
+  ],
+  "model.layers.0.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "5d2551dc2b77bb4ccf3a3e0f67690d266c266d076d93c61b2a7ce1c3d1232bf5"
+  ],
+  "model.layers.0.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "958d333a9114789ebb310ef79098a4acbc231f71a0d25211f9a84c99c4893f81"
+  ],
+  "model.layers.0.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "a5b1b26db3ca0143ebe6a57806e696b80b8262a15e903d606a728b27dfd0d93e"
+  ],
+  "model.layers.0.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "b3865588813dd4131c42b537022f2780e8261dfdcedb94d522875ac352851992"
+  ],
+  "model.layers.0.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "8f990a253457b48650a85e408fc655e35c8737df7efedb043c6cd261cd8ade4c"
+  ],
+  "model.layers.0.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "942290d85c1ea510fcffdfa2eccdfc20840eecbc3846880277451b4ac9d54810"
+  ],
+  "model.layers.0.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "8361714056a3bc9a5079030ce9ce5bec25b5842a24e87d0adbca6a68a4933b4f"
+  ],
+  "model.layers.0.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "20cedd150ba122fd7a7b01f1a0b52e856e6ae924e7e4d9ff8706d467dd14db62"
+  ],
+  "model.layers.0.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "7cc40ddc4423fb3ef2290a80dbd670908f5f732c24aed3111ec01239b7e2244e"
+  ],
+  "model.layers.0.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "243a3f3e20efec38e77d367fea0375647697fc65eb756e2a5f09a49f7fd125a4"
+  ],
+  "model.layers.0.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "3e0b90eca68766e0d59f4a7e2e6cfa278b65c92ad3ebf201d27949607b6cf43a"
+  ],
+  "model.layers.0.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "75fa745add6e0114a3112aa95ee473b55e4cd5b01e117ece10b798e29fb46bb8"
+  ],
+  "model.layers.0.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "0ae699c952a5d3aab8e46a631df42de1c3632efdf809bbb70279eef9966dfa99"
+  ],
+  "model.layers.0.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "fcd5842c4517604925b08e5025aea19a3e00d7a0457eb3a5b80614ecb533479d"
+  ],
+  "model.layers.0.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "f7b8812d74b66a70dd4a397956313f058718b9d7f02ae1bc5f96e160117acc31"
+  ],
+  "model.layers.0.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "5a5081010689eeed53751eae4e23047a09f19d9cf7c04494d3a13dbc3486b532"
+  ],
+  "model.layers.0.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9a48eb6b871753c081adb4ac9a1e39586d2a991689d3d670fe301c5f08013ea4"
+  ],
+  "model.layers.0.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "5678a601ce99565babecf1dee1b70f11d5a91ace4deb2f1784429e2e783e23d8"
+  ],
+  "model.layers.0.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "5c8018cfde16fe0b341470a66f0434ec2b6bb61b1a0c1eb0ac08437f3ec51a8d"
+  ],
+  "model.layers.1.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "6168ec5224119dda3436d1d6b6c1dd0d88c7d0da4d3ef80117bb6078ec9abd3e"
+  ],
+  "model.layers.1.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "6ba27deb4373a6f948f63eb3fdad231228c21da063ed5aef12695274bc6705e6"
+  ],
+  "model.layers.1.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1b960181ac5bcde3ac11dbda317d7c85896d7e1324d6ee595545dc93986bca05"
+  ],
+  "model.layers.1.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "893595abe2a2c4f7dab84aa578e0d0b394a572736c370615b81c51dbb7c9cb4d"
+  ],
+  "model.layers.1.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "0a7bd0f21bc2e2e4244a804bd1dc112829bc6881cef121c8f1cfb619070909ec"
+  ],
+  "model.layers.1.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "49f49db06929e5b100442d4e26ed638c08443982ef26081800ae9dfc2d2a775f"
+  ],
+  "model.layers.1.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "10a0698c218f688386492b0f1e21ce028fda4a7afd91541f20bf290b780f2956"
+  ],
+  "model.layers.1.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "163d62444ec2509f1d0002e2f4a031e9a7f098514ae1775cb3fc02347847f7e1"
+  ],
+  "model.layers.1.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "7b148ecdb6f55c443ba934675d099bea22d6df603f0b8a38247fc2aef2b5107b"
+  ],
+  "model.layers.1.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "1220c2d840a10c2d4e806d43f084ec53c2e5cafac8ea12998bdc6ed45c00d300"
+  ],
+  "model.layers.1.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "07500d5074471642cddc2e065581b9c9c96b50326610d43d7fefe9cbd0376437"
+  ],
+  "model.layers.1.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "df7a7e124efaf3a2dac7c0a379cb9f2ad15015e87f7264a706115c088b637bc2"
+  ],
+  "model.layers.1.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9a3c5f488354abfff0b0491a4d79e8286ca8e7ac5098211f3c785c6bc7ac29ed"
+  ],
+  "model.layers.1.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "43b478b625e28dd23e956fe5899690f12e80649250d3621ec4403dbe37ee3bce"
+  ],
+  "model.layers.1.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "59c022338df0857a2161c365527cc68fa03109161cd62cd5b8c6eb2567327484"
+  ],
+  "model.layers.1.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "7a5b1650520dd83712e306e5412241f0bed587ecf9e44bc890648406990e44db"
+  ],
+  "model.layers.1.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "8c9b81ddfe56cb845665875d8fa95d8ac83999975e0e006ac963ed746c659750"
+  ],
+  "model.layers.1.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "fe6be8c4049154ec5d95e97f720718b9f4a5a96e4482536a1448e0fb3ff1e05a"
+  ],
+  "model.layers.1.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "57f7833f2d69578753dbd69049e80b78a4ebc3efd8d0054e3b265c9ea488aa90"
+  ],
+  "model.layers.1.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c7f6f2206c621f8bdaffaa476d3d5c21edbc61b5e59a4cf268fb977c3bd0a4f9"
+  ],
+  "model.layers.1.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9dcff99517e673825ef6954d55c4c6e20dda486758e21a364e312fb665fad62c"
+  ],
+  "model.layers.1.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "291e8b6e29be9a138af8228e0d3849aefd20df6089f0a6184eb35ee2be73ddb6"
+  ],
+  "model.layers.1.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "b8afa140018a18d51d5b9cbf6ddeceada34efc880508fe5758c30a446e89f334"
+  ],
+  "model.layers.1.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "6e627d1e79e5dd6d1b5364eac8787ee83e10d718fb69fbff45563a3c6d56eeef"
+  ],
+  "model.layers.1.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "52779e8b77f5458d92565a01e494803e4d1d1ed0e4facff72f86400bc2bb012f"
+  ],
+  "model.layers.1.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "2385f479f1b512dba54a3829dd8e000a5747e215cfb92079f93ef293640812ea"
+  ],
+  "model.layers.10.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "1028da14a7e7c6bd86e4658cbd95fed97006a12be1cd4b6fbbc3b3c86ed9dc49"
+  ],
+  "model.layers.10.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "e327776ddab53164b8ac0d4581581d159dfc77b5180e5437f911666c97667c14"
+  ],
+  "model.layers.10.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "15d7d4f02f3b2286885750488c519b09756069d56d6975b1b9487c279fe32d8e"
+  ],
+  "model.layers.10.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "afcbb90ad56d6db4d2fb1c10168a308358dff041cc6008c9ea3a5010fcfb24ae"
+  ],
+  "model.layers.10.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "b296e7fa4d60caff2e6ca5f2b9670398778807a1328061357865a064c9a19b1a"
+  ],
+  "model.layers.10.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "e2d57ccd5591a29b610277504276b376e900cd9dc0c8aeab2628b007d12f903b"
+  ],
+  "model.layers.10.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "69e1dfee3eaa59d8a10a8a78adee43a5250be1a5408beacd11863fa2322477af"
+  ],
+  "model.layers.10.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "2cd0dfc84ef53c25a198e240987e51460fe19f2f7d1263a99286416a18dee1b2"
+  ],
+  "model.layers.10.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "b01efd4016c7e8fc64df53e04bdb931a02e88222298a0f85bf8f0818fe5edf8d"
+  ],
+  "model.layers.10.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "d0fc7686bb0e75995bc41545d952fb96c3b04dbd664a920ea97585e2849c39e2"
+  ],
+  "model.layers.10.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "0a88f57efc054de2e7b2b05a889808eb232a8d846b25f2ce0e20bc0a85211c28"
+  ],
+  "model.layers.10.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "b0af283d32577901a2616a3f51fca46b14712f113ffbbf2c28a8220152ca42f1"
+  ],
+  "model.layers.10.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "b6ad8039c0908e41a0b11c70264b8abf1960899b021a65b49725e1dad05059e6"
+  ],
+  "model.layers.10.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "fa85e1886798a9c902a25ba4d6ac8d1d7165d272c41b932abea18d468b9ca399"
+  ],
+  "model.layers.10.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "ae17a465c03f68094135bc756803131f2579ed8563376d260b7603e169c2123d"
+  ],
+  "model.layers.10.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "0238dbca3aae7cb367d4057ffb75a9edb72c761369c17a7ad1cb8ca3cc8127b3"
+  ],
+  "model.layers.10.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "eb1cf4f7518eaa40d1457bced6311f3df2c1694365d91ab7be9bc2a83ecdc47a"
+  ],
+  "model.layers.10.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "d0d8c0da2d600e850ad386e304b9441b948dd2595845bc5f289881ed205c81f0"
+  ],
+  "model.layers.10.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d6b05e41fdd9c770e35385bad3b891771c90d14f2a2e29b4b079004121cf29be"
+  ],
+  "model.layers.10.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "fcb67f55747a4cb780ef4d5866482a6434c8595412b827eb3dbec7974cd20292"
+  ],
+  "model.layers.10.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e0360af28ff33a0a7fad8c6605a678eee92b4a0ca9e3b9d7c60acbb24fade10f"
+  ],
+  "model.layers.10.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "0b2fe60bbf9bb7908f13536561c7bdba881690e3f5c1e8a6665fdbbd4d421bbd"
+  ],
+  "model.layers.10.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "0af80551fb5dd132bfd1a33d16175564328633ebad55b18512e9bc1925b278b1"
+  ],
+  "model.layers.10.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "54879b9a7c822d38d41ff97575225e1e2f5add5db6b043a4b0a2ef10def47d68"
+  ],
+  "model.layers.10.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "1f8ee318d96bc1f43113b03c74caf32343d11078510fe743d9a19004066f749f"
+  ],
+  "model.layers.10.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "d13b37680e20dbbe83b4ccc856c9a167d87fc3772c84da01e648fd4347ed9738"
+  ],
+  "model.layers.11.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "54faf6802a5d665566f95f847fa1d0159381495acbbab1898a0789221e40c612"
+  ],
+  "model.layers.11.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "2546b5006d162a0653ae99c60477f01655111f0577f7aaff04b86f14b6e1b763"
+  ],
+  "model.layers.11.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c8ce1834bcbdbb71792ee74d4db150e0c0c273bbd1b0a052156b46b066559c5e"
+  ],
+  "model.layers.11.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "8f2fa8d6d41d38ff83c03d52cadc4473edd7429db13cf32f312a33b92ee0a1f8"
+  ],
+  "model.layers.11.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "13e528162f4e0d40555360734ca55154c0b32a3b323864fd56a52a50c54108c3"
+  ],
+  "model.layers.11.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "1013265d1ef8b8cbaea61a4d942fa3e3ad57cc0143e8e4dea7f29cd9c8045f09"
+  ],
+  "model.layers.11.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "00d01be245d4f2bb33a1104ee110be4500c5cf9306ef05ec66d88db9cc5ed3fc"
+  ],
+  "model.layers.11.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "57a52efd696e52d3802483b2bf27b72852f72bd1712f5d2b04a582d779546c05"
+  ],
+  "model.layers.11.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "83525ac27638fe0d5381623b770a743eeed6c02cb35ca243c2edbd3c3beb467a"
+  ],
+  "model.layers.11.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "36c8b5d86c18e9646afc42c9e98d4e1e6a2219df5935e24ebb9eda17a3c2fa87"
+  ],
+  "model.layers.11.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "af5d9e2b0570c8f7e0eeef3fa9bff3c5cc2145b38678eba628fc86e071f85c1c"
+  ],
+  "model.layers.11.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "19b0c832bfaf6a8037d0886f6fce1e140570d7f78301e3d373f88f193fdec67e"
+  ],
+  "model.layers.11.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "6c4431d9ad8d760f00272783c0de032201f1f56ef2b2d3b6a580b46b8140e72e"
+  ],
+  "model.layers.11.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "75334566c922d5ae59aa4979ab75d57a534badcebe17a94002d101ddfcbe8975"
+  ],
+  "model.layers.11.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "c008bb26a769bc2498ddbf705186738cbe529bdae00fca661e0029b9e14682f2"
+  ],
+  "model.layers.11.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "b9b64274df4c7f637043bb634085c580d5aa085628033b875c618bac121b12db"
+  ],
+  "model.layers.11.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "eadd765e370fb277f2c874efedae6b7a3a4820f40566cdd2d703daa27f9bf68a"
+  ],
+  "model.layers.11.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "6ea1dbfc700a57375a3e9688d6446137abb98ef2d34d2410c86ed56b2c3a34fc"
+  ],
+  "model.layers.11.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "fb568a2bb3c4f30d58c4df546df0631e4ef9cb6ce439c44befc976d7ea742f6c"
+  ],
+  "model.layers.11.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "805577a690e007a406f52abedd8b2081a3ef100ce15c86cddb4dc62c91fa58a7"
+  ],
+  "model.layers.11.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a6c97bcfe2e842a4d3ba4aa21e63e268deeb15ae36a2e1d3a41a501bffd4644d"
+  ],
+  "model.layers.11.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "24393b015e4d13f014e8a4f2738db1eb732d69d6fa2751d8a32b346cd5a88abf"
+  ],
+  "model.layers.11.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "229580fff089043d745ad19bfffc992b9ad22333d5d279c3f5381248931315ea"
+  ],
+  "model.layers.11.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "292c1ee09ae1ce965ed1193b6b30e0df33394f7094e664f7e2c4c1d5f9fafa12"
+  ],
+  "model.layers.11.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "82ca99d33871ea4ea413bc55767596a97e44ce95ece6cbd9f0588d96d6322a08"
+  ],
+  "model.layers.11.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "2d418ce8a4c4d107fc85c6598b3c2a3955a02d563e8d1ca4a3cd77400a4db3ce"
+  ],
+  "model.layers.12.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "d902f05fc274e8166bfda0731e7948d8a5cac72dfd31c896c8ce68c913ccc52a"
+  ],
+  "model.layers.12.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "36d88b0207ce44a64b47d903ce53f4fc25d0b14485f4e4b66266d6357137d3c7"
+  ],
+  "model.layers.12.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d1402a11f7b58cb7326c972f54239bd8b31170e0605c8620f8039e9b121a3436"
+  ],
+  "model.layers.12.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "2d869ddd07e052fbd139593214c6a828e27bc4ea79430c9d64cac05b0a47c16c"
+  ],
+  "model.layers.12.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "020c660b32c6b6cffb2a29ab99647645c612dd3628d7b16eb11a865a0131a021"
+  ],
+  "model.layers.12.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "85024e9dc2edd352d176ad688fe70a4f3345d73cc7ea3d39a7795261e5358358"
+  ],
+  "model.layers.12.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "c41c0c8992262e4dd8d6efe6265f3be859109d9377459086a2285dcb9a0e6665"
+  ],
+  "model.layers.12.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "16ffdd8dc2331168f888a7120857575ceac65bf5502222e6c8db2bd58d3a71c0"
+  ],
+  "model.layers.12.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "d0d4bccf78f84ac4295c2f8d8d3869c2419c969ef650d21065be0937c2a86085"
+  ],
+  "model.layers.12.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "56a53b8045b74f54a9e10de05c7676f4fba52ef32d1d85e2d327392df656337f"
+  ],
+  "model.layers.12.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "9d163a064fdc4a906eb59e21d9a45e645b2629bc929cdb04debddde4ca535099"
+  ],
+  "model.layers.12.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "cc55e1f4138bbc596614801eb4295b0e06f43163b6b87fd25c07bcd85ac4087a"
+  ],
+  "model.layers.12.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "0a61da9bcee65bdfbe5af25de823a74d87290a3d997694ad60332416ff11f34d"
+  ],
+  "model.layers.12.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "053ac28cb52e1384a0cc5e119154876d62be23d5330bab937c9b52f93fc093ee"
+  ],
+  "model.layers.12.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "ed44a59fd004b5d2d9392bed40b18bfd0770269775c0c9ee020003c2c10040bc"
+  ],
+  "model.layers.12.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "14fbdfdaa4b985845fcd040050461533dff95f7644be0c1fe27c5432a01fcae6"
+  ],
+  "model.layers.12.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3c16dbeace934d8abb6b26d09066735c3ff7ffee5d39264eb271eef791c074a6"
+  ],
+  "model.layers.12.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "6a71416d7668237fefbcd73581e46aafa833598a01df91d65366255c1eba79e8"
+  ],
+  "model.layers.12.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "194c6690d0347c1376e4ffa693b3d376bdd92270bf7e5fb6bad1d1c0fea25fbe"
+  ],
+  "model.layers.12.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "fa554ec94159b8772d802bff72fc45832931289a705efde48d1b3f7fadc1552e"
+  ],
+  "model.layers.12.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "74d829c6149ffae8517333d3aee9694b59ae65bd1d9fec08e6dd33d291186958"
+  ],
+  "model.layers.12.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "8b56994c130efa296f88281eb3b8a26fc2726171ea1e30927ce60f6bb13ba665"
+  ],
+  "model.layers.12.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "7b36d3d079b8ebe291e4ad9e5821b4a3206557efe0dfae14d1bff626822f3470"
+  ],
+  "model.layers.12.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d8ea51b34a741917c22debc0dccc73f15286042559df3b66453ef5322ffe6a77"
+  ],
+  "model.layers.12.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "e65c1cabbaec857d2acda509ba304fa42178227a4427b1e835355cfd396e2dde"
+  ],
+  "model.layers.12.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "0c192570406db0a1c504b1e640cc9fc46c0032ee0af0f621aa5952ea89c5aa32"
+  ],
+  "model.layers.13.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "8b0cc0c39c30942dd8c9224d7af7a80986e816680fe503f55b18fabf24cb7b74"
+  ],
+  "model.layers.13.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "4961278d3574818a95b05972872c853a32b8b1c7cb7262254e2d512f9eebd7e6"
+  ],
+  "model.layers.13.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1bdf34afacdc9508728848d29981fa0faf45327c03a05b80615b192708bbd949"
+  ],
+  "model.layers.13.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "cfb942d764eabf501537727af5d94f3cefb52d420652dc81788d031ae5f36daa"
+  ],
+  "model.layers.13.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e98840a465f1bf1bcfd45d8bcb8fd0ce28ce1c4726b340e64f7bd3b44e2d3095"
+  ],
+  "model.layers.13.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "6c7eb589ad3834ec2dea28743c37a908297c8839dcd6d0015746427729803d48"
+  ],
+  "model.layers.13.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "6e6a93eacb7d77a572c0dcf9503011c2f5ebfa46fcba1390e1f02cbf7606777e"
+  ],
+  "model.layers.13.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "db9dd8aacb7fe30263f10236d37186d8bc0a2119274f36f5b4fd7d84af9f2c47"
+  ],
+  "model.layers.13.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "caf8105d8db2411d8b83b7bc510ba22d5eff90f254b083523cf089641f3d908c"
+  ],
+  "model.layers.13.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "8664e97f113c26639af017a17d6d7e3163919d10481c1677262c0658e61921fb"
+  ],
+  "model.layers.13.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "0fdfea79a0bbebbd775b0fef05642e803426379085ec1c949ffb059faec3f878"
+  ],
+  "model.layers.13.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "822207887d1d9834db9cc490cbb6ae73f478f6f34b7033a8504b84aa5bcb2bd4"
+  ],
+  "model.layers.13.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "7fcbf7804cfc4c5f439fdf425b5183346da7bd128677174b024cd0828fe8106e"
+  ],
+  "model.layers.13.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "19c90267a5d9050c13d928061c83fe10475869cb18ef5f09a830c2881b91fdd7"
+  ],
+  "model.layers.13.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "57cb4cfca9454954c65e787dcdf43ba4a099b2880e2666fcf2b0f53ef56db110"
+  ],
+  "model.layers.13.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9db5d8f7dff4f0613cdce9053cae76fc3a8b8c5a53b6f9e07437b32c518983eb"
+  ],
+  "model.layers.13.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a3bfa229cbaca087a0b57ea3dab3fb3973ea5b65195bff233f06eb8c37a5a985"
+  ],
+  "model.layers.13.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "13109b576a249c89eae217ed6dfe9d43134a74c552d9c233642cfee64ed2b769"
+  ],
+  "model.layers.13.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "13e11ff8ab0b98c7ee662cc0839dff79944e53817361fe7d0b1d86f3888cc8e1"
+  ],
+  "model.layers.13.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a6b7653440544f09a1f64cf80db040c964410de48dc99cea6f8f9a14cc662b74"
+  ],
+  "model.layers.13.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e30937a2c4206331a3faea9180c030e88e52d465a08401796475391c404cd4d2"
+  ],
+  "model.layers.13.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "9ee220d41577b01d2690d19a8e65d6fdbe66b721dadeccbd0a16097607104e2d"
+  ],
+  "model.layers.13.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "35450bfd6ec9da0044b18c4fcc99e79d4e8d4d88f420af4403143f51ad0e27b9"
+  ],
+  "model.layers.13.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1a542e50e6d990240ef032ef6c81fabcd42cf8acbbb7ec7a644a8deaae92f56f"
+  ],
+  "model.layers.13.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "dfaaa49e0f07a11a2047fa700a0e364350a297cde18eeef93041a3d6670a1030"
+  ],
+  "model.layers.13.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "0953129180eec4746076ae5e9fe33071bd959bbf7040021350c2a38ca2ef7495"
+  ],
+  "model.layers.14.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "422f138168e05002f36d3dff0d9ccc1bd0a0072d117b82e5de3b8dc9f123b1a3"
+  ],
+  "model.layers.14.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "e58b5f384cda8f0d3861b73b6e46d267fab5d9434b9b2530a4e94514b22759bd"
+  ],
+  "model.layers.14.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "51e61746ce25a9ca9b73a18101e6dfb85ac559e0dd7cad7b705185efc11ae56a"
+  ],
+  "model.layers.14.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "261b528f7491a3469e40230f95c1f2327ed96c6d805ae34915bade48beadcce1"
+  ],
+  "model.layers.14.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "53141ac9d17275c7a1864d97f22960bc892b9ef7ad665548a04eb56587cf4355"
+  ],
+  "model.layers.14.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "a5b07610f55a9cd18acb83df2ac413ed52062af4b5438e336e79d8a0296d0eeb"
+  ],
+  "model.layers.14.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "38c877eb7979e6642681d4cdd378426ecf7248bd2806061952f540fd0c4b4dd6"
+  ],
+  "model.layers.14.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "66b3b63e93196c1189f5ed72fedf7ae097fac076e0bdaa57f64af125ee72f01e"
+  ],
+  "model.layers.14.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "ea7b705f923e373538d8c1515f6d216b776464138dde1f95a999e3912568bb8f"
+  ],
+  "model.layers.14.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "2763ff50fb95d1190594c4666cf52fd9112d361d162bb0d0de94156412013049"
+  ],
+  "model.layers.14.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "bab6386a7bfcb22bd879c7ad5c4fcd856aad9dc412fef83144bd0488678e8bd8"
+  ],
+  "model.layers.14.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "32211eb0e19a016fe85206651d757a265af4c1d1f24385e8f9ec43256b51020e"
+  ],
+  "model.layers.14.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c0e78edfec585300e041b9dd4ffd0425808bf74d57882d053a23f11e02ebfd0f"
+  ],
+  "model.layers.14.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "9edab33f22a3bb08a76de09481c1fac3bfb18b76b7aaf1e39ad48b141ae2516d"
+  ],
+  "model.layers.14.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "72b9433c6a8262e9a2d49bcdb5fa1bd3c371b8868bd9d5aaa1df581c6cf9753e"
+  ],
+  "model.layers.14.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1e20252a8034809a957a9b703c62efc1de3675cfb2e388e7432ecef86f91831e"
+  ],
+  "model.layers.14.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "7c766665fa7ac8c1d877e6cb535bfcb971af1e005396b751cbd99638808b6bb8"
+  ],
+  "model.layers.14.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "9b64d30f4bbfe4b7d2b4f4491c7e70dbcfb9f8fb8c23828ca5696ec551fac556"
+  ],
+  "model.layers.14.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "f45358faacfe2a7eb3f1501175b6d7019138da2a180dd8b3c87dcc3d694ed6dd"
+  ],
+  "model.layers.14.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "ef79f312bd2e3ad399b64059eb8114e247b25d22ec41b958daa753e9ab055ed0"
+  ],
+  "model.layers.14.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "f0fdebc85f8fe98e467cf1d82d3e1c4285c7b9898da736a0fbd01654d7a1a695"
+  ],
+  "model.layers.14.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "005ffeee78636113d1eea7cd0370f5bde051a266806213fff29124e2f05a503f"
+  ],
+  "model.layers.14.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "df9a2580b86f1eec8fab2b600417836ad3c607669413df093951bb3a6d390ade"
+  ],
+  "model.layers.14.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "8c32ed28d07e12769bc611d01d7852078c1c90723a464a5c7a7bb74db3f2236a"
+  ],
+  "model.layers.14.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "399b40ab68401ad987469467b62fd488b0b46ab18e6ff36548f649c85927126c"
+  ],
+  "model.layers.14.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "5d40ec0450d11f6d66c2bc839ef99fdbfb63df7e56fcd44af260c69860fd30bd"
+  ],
+  "model.layers.15.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "b29e14eb62dfee35f84b56d6ac4cb49c16d271df542532b282584c57e4e12a9c"
+  ],
+  "model.layers.15.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "56643649719eb78ca84d349ce156db55489a3ad06c21ddee4451d67f6a6390b9"
+  ],
+  "model.layers.15.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "cc01bc7f2b6698db8eaac541482a697399da7393a0e28b295e3bc84019d2b97c"
+  ],
+  "model.layers.15.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "0cb022e37ee43f9a8e53bbd6fcbd12c4bbf1bdc64a79922ee950c75dc163f512"
+  ],
+  "model.layers.15.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "ae19657e8274713757956faddc7fdf95705fad475106afabde10931b62a99745"
+  ],
+  "model.layers.15.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "b0b1d39b909efa14349aed375e0f4efa75d3d3dd65888a9d74eb81c5ff56a16d"
+  ],
+  "model.layers.15.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "3b1e2e0204e5562124d771b7df64d112d6e0deff4332e1fe5e2808c17a4833c6"
+  ],
+  "model.layers.15.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c4d8b9461b839227bc069e7906abeca42a9732e150ae3018d12c5ecb8d8d542f"
+  ],
+  "model.layers.15.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "536c72d208c7a2e4fc48a429017dd3a73ad265cf03e71999012f074b20ae47db"
+  ],
+  "model.layers.15.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "e9f97ec602f99ede450ce74f8140734992e59f522743692e8793ddb048427b41"
+  ],
+  "model.layers.15.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "803f3ae28541b14bc6179a622628fe621579e0a0b891b2d8d3ffec426b0394b6"
+  ],
+  "model.layers.15.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "b57de47a4408f1ae9318fc3145fe61ea591b660e3938de4835234668177d8c3c"
+  ],
+  "model.layers.15.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "aa9d56a2984a74e8b43c17a134e5c7621dd74a812b07572cb7676289d678fbd3"
+  ],
+  "model.layers.15.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "5273cf1e64895cc7caa8efa449a7c14e3d41ed91d74be4b462f382c53338c59a"
+  ],
+  "model.layers.15.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "e1af7d4efb1ec5c0fd513b1ec78575c2551d2a011f6375dc74eb00eb9f6c18e4"
+  ],
+  "model.layers.15.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d01ee18d38acc4e1124eea71556c443b6bc1d01d23d5bf27c83d5d3e6270a030"
+  ],
+  "model.layers.15.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1940065fee4d78a3d096c618016ab5f1ce52cec900b1e9187c473d5ae4f9168e"
+  ],
+  "model.layers.15.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "c159d878e8e682d3d2b8a841ae0b3ae4532debcc4e28ae0a04c963233b29abc8"
+  ],
+  "model.layers.15.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "632349ccc4d2c4b17572c609418a7a9bf3141084e85ea4f46b830193f980e876"
+  ],
+  "model.layers.15.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "33bc767ba8bebc0d3d5a80268e04881062e348f4cae07d859516219f4aef1fda"
+  ],
+  "model.layers.15.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d48c21070443c043b389538c014fde3b299ea332445021a202435baf7c82e98f"
+  ],
+  "model.layers.15.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "0bc7a89c52be74976572c68c3899caf03ed4c3cf82e30659b78b73c0173ca527"
+  ],
+  "model.layers.15.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "efa92bf3825c2bfa686645095a11056f08fea2b53c9b1450f5a41a6e7b465cb7"
+  ],
+  "model.layers.15.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "98478b08f9d664304559c9f5b6159b26f35767ba036da4e44d308a73f6b3b53f"
+  ],
+  "model.layers.15.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "4aa82c8241040e4c0f76c35da7359163ca779b2cd4ffba00f42fe941507e04df"
+  ],
+  "model.layers.15.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "2682d65583a546fbc86f7388ff6fd05bcd79984825d13ad664c8869258e76334"
+  ],
+  "model.layers.16.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "387e0f08caa28e820a1c971c8ee630431dd7db2d27e93e96f58c762c39bc1dbe"
+  ],
+  "model.layers.16.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "a0331385740329348d24859edd5508c648031373a46bc36b45037a347f1c50de"
+  ],
+  "model.layers.16.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "4988f26defdbf4ff3d08cade574d0bf11e53c5ab23ecc7683126dcb0e0951c71"
+  ],
+  "model.layers.16.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "888be8c6a818751a6c0964736cff42861a2be88c470819a5b7d0f665da48b5af"
+  ],
+  "model.layers.16.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d01ca5614b6e78aed91f0ad70282fa08c1f4d569d706d39b7a08ce801d6e9dbd"
+  ],
+  "model.layers.16.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "29bf96656f6dc2dde24d02be3dd34f05dde43e25632629ae10a6d4c2614521ae"
+  ],
+  "model.layers.16.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "3aaf274579c3e7cdce6afa90d70e9dbe544e2b0808e3cae54ee6cf95d74caed0"
+  ],
+  "model.layers.16.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "f9b58b352e03d645123ec4864122eb187b55776529bcfbcb4f07ae7aa73b504e"
+  ],
+  "model.layers.16.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "26ee8bf08f1e7b5076b3133bcc1820c30b4a310b3b3e7e88d0c6aa3a239aa57e"
+  ],
+  "model.layers.16.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "050baae3c45944597cfc35a3af70e0424a97e8f9befb2bf07c937aef045b2505"
+  ],
+  "model.layers.16.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "16de215abe61dd575c38ea0c2f8d751750bef8268e1a97f8c6b43b9f940083bd"
+  ],
+  "model.layers.16.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "f4128541305e67551cd834a22ce0f78a356fbfdf1005b2abd57ad0a8d8bd89ca"
+  ],
+  "model.layers.16.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "b79d9f9b75dafc2c74e6947db889ef8afd6b6dfb644c8f58f252f4d3bc9a761b"
+  ],
+  "model.layers.16.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "aee5b6b72151029e3cb93187861bb4761d5e27cf14ce12e7160b48fdfaf8646e"
+  ],
+  "model.layers.16.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "12d0812c290f5ac258c0b4ed1b841e861332253bcc1053203a034f4e932e4074"
+  ],
+  "model.layers.16.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "0d6c6384ae2b8679f0bd70367022b8bc6ac4df578da0e66fb40df46d5553a50b"
+  ],
+  "model.layers.16.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e15a1fdad01180f16e8853a039875f2470191e765e18d08ef8acb6cbc98a8ea6"
+  ],
+  "model.layers.16.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "f079e7f721aa92d02d12cc69652ada27ae32a6378248c58941edfc5067088e84"
+  ],
+  "model.layers.16.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c31d0f62c4ed84a4ba0c6f90ba7d0cdafd944cba44441877be0bdea8e9d49f9d"
+  ],
+  "model.layers.16.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1f6f91f5094124807fb127c5524c3ed1ac5da4f10a418702dab1da0ea6481f15"
+  ],
+  "model.layers.16.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "b921435e7aff48bf7033f0196e06aa39438ec5e4b7a39f02e576c987efcca708"
+  ],
+  "model.layers.16.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "7e929c7ee2ddcfb8c6948e5a9879c861842227c1841de46e869fcdff6444ff90"
+  ],
+  "model.layers.16.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "cb2d39279a073c7378f9cbb730604c7cc1399b2e79baf6ecf4e838731576a561"
+  ],
+  "model.layers.16.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9c375349fe81922973bc9794c6c71a5e2aea871f0259a7f5c0ffe047311efcc4"
+  ],
+  "model.layers.16.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "f02cadd23469836695f112aa4fe9dc2dd040102a75e2aefd162d16aa987293f8"
+  ],
+  "model.layers.16.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "51714fe0033a0edd8a7157f8d0543fe3a92927b9171ec13f30633368cce4b8e5"
+  ],
+  "model.layers.17.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "ea9539384269d462888a6bf40fec057dff475dcbc58e33f3ee1cb719505f628d"
+  ],
+  "model.layers.17.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "0d84b8e069e13203053cdb28cff493babae68a566d1fd2a604b791366eb51d84"
+  ],
+  "model.layers.17.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "73f4ae196beb17a6605af0d3ff3373548b4d1cb46da37f16c20bead9f9764036"
+  ],
+  "model.layers.17.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "e33de3aad09d8e59670b91c9628a0732640eae1cdff2a33ed2aabac3dbb54215"
+  ],
+  "model.layers.17.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "97ea32f4d67e5700c62d8a7c53a1d5a399291621445862f2d697911536cab3c1"
+  ],
+  "model.layers.17.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "6b6a759fe3c2d63f3ffecf861c582be41c6c974a2fc47efad00ffc3782e1275b"
+  ],
+  "model.layers.17.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "fbc01f9909ca34f32081723a1ba048a2d0059c0077bf93573a1abec8fd24c95d"
+  ],
+  "model.layers.17.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "4bcfd703d4b337f2fb483711255a44d1a21c1caf70f9522e3ed77577d23fb374"
+  ],
+  "model.layers.17.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "749cb037a4bf47d82286548a660856cb9ccf3b27cd7482e93cece1149ec6488c"
+  ],
+  "model.layers.17.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "f3e1e202c062c010e967ebd103f72a60d0cffb60826d4b256fb711f67cce89f4"
+  ],
+  "model.layers.17.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "1a2e114193860aab4238ef05102261eed86ed9126a489d0e253b8a352fabba14"
+  ],
+  "model.layers.17.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "0d0c72b055a5d62b4f9ea800dfe12c572dc28f684fab2785aba38f967c01f87e"
+  ],
+  "model.layers.17.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a9a6ce051b00b2692da876caff38624ee65cac672d038f001e15c6817505af9a"
+  ],
+  "model.layers.17.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "7a97ea9b4a3376e1d1a6bac346b0ef4a7e8eeb60cee6d9274dd6ba2f462c9656"
+  ],
+  "model.layers.17.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "ae36cbfacf2a7804e630a80965819f6508e1e377a09d4019b4b18613d1e8cdf7"
+  ],
+  "model.layers.17.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "5c53a86f036578f036a0b353afc9c81df316957b370abada1315e45fd672fe1c"
+  ],
+  "model.layers.17.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9092ae3ae605b87793c4c2cda814a77409597b690b54ad5ae405cfdc9f6c5b3a"
+  ],
+  "model.layers.17.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "a65883c73e5e8ca6bdb708cd5a1e1b62fdd15dc1a73702df3df4b90be6a947f7"
+  ],
+  "model.layers.17.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "6f5f4a3d52ba24abc3c482c9bd962492192494988b11f85fadb12a16be4b7a5b"
+  ],
+  "model.layers.17.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "879ebbde0deea7c0ab825cd14a1338b56cbef836ec1fbf82058e8790841c442f"
+  ],
+  "model.layers.17.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "5a6a1d952e08d919b3bc595dcbd4ca4bd2a1a9d932c913235a174d8bdd34a7a7"
+  ],
+  "model.layers.17.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "23b1ac68b61ba4dcc46836a5f4a7ae53d0e910d4f757c42b19b792fe36861846"
+  ],
+  "model.layers.17.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "6fad7868a5522ad924059d1a1b455a1d39c9ba8e53083f56c9fb16e06a29cd79"
+  ],
+  "model.layers.17.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "6ceabc3180000c2b642f80436c6dfb23b1fbeca99b1cd876b3f9b3285df285b6"
+  ],
+  "model.layers.17.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "575d12386ebc20e0406e0a753d872802dfa28f50674f2a8ccfb7a44ed404c1f5"
+  ],
+  "model.layers.17.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "12812ae3d54e927ec3bde3f5ec09df82e074bc721516e55307ad910d4fbe968b"
+  ],
+  "model.layers.18.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "58ca5cc6d4e44c6ebc64baa50e029fcbe0c27f1f7f3f6f28d3f0e9800da5fc95"
+  ],
+  "model.layers.18.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "28c48290daa04683922c0aa40a86198414adfc0aba4b06c78691fd9bff591d1f"
+  ],
+  "model.layers.18.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "ca34c19cce23e2036d61d98014d9c6a9e023b750e59bbd6fdd26bb687c6e129e"
+  ],
+  "model.layers.18.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "8e678cc1c0c52e7166dd332701476bf7d09546e8b98140439fec938b411bef45"
+  ],
+  "model.layers.18.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "da6addefb84f08e4720ace3ba61186150b321476e2fc16bd6808aa908610d3a8"
+  ],
+  "model.layers.18.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "bf7ff461eb1735fe7f870bd74034c03e1c3b929a2229990dbf72007f2ffa8a54"
+  ],
+  "model.layers.18.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "c95546919a41846e1e716d42c16df5fe65f596a9b47cfbf4e87bec0653fd32bf"
+  ],
+  "model.layers.18.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e8f92c533bca15c2d91a7cc3b91b1d51f62564798c0e08585d1e4e3ec9130a69"
+  ],
+  "model.layers.18.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "c6b235582391073274f25e09acefb9d03476dcef03fff16761126ca71371f772"
+  ],
+  "model.layers.18.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "76328e10e810c8f8dd2ece56b86e93015c2c12249e90791b36549b0b553458c3"
+  ],
+  "model.layers.18.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "5941107eb7b4ae322bd407ab231892f15c9a13d905754d71d656b31ff9fd7962"
+  ],
+  "model.layers.18.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "ab39ccdebeb6464c69f5b0d98de237c71f6733948ce8031a2578a0ff44e6d23e"
+  ],
+  "model.layers.18.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "436c7ff1bd12a530c3b447f213f35cc6ac6bbc029a16e42df448f2a1a7714e18"
+  ],
+  "model.layers.18.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "eeaef4d1c359d98ed55fb73439bf159355c7848a0aa98c0b7369fd16939f1d54"
+  ],
+  "model.layers.18.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "7fde7957665f763c4afd6e670d132c708f431a9772608e1d4171bae1e9a19d03"
+  ],
+  "model.layers.18.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a685ec9705f6c5f237521cc8a7e88d0bcb4ccb488c586526750abc589c5e742d"
+  ],
+  "model.layers.18.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "bd7ed40be15c15a2001275f6d701612cbd5abd49739ff3b06c872a3d7505867e"
+  ],
+  "model.layers.18.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "82ac5aeafcb5b79025624013350bfc7476682ac5b54cfc410d064fdefbe9340c"
+  ],
+  "model.layers.18.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "281f0b48dcc0f98337d2e7e3778cc3f2a6c70f3386264517cdca80730073a7bf"
+  ],
+  "model.layers.18.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "86a19e909840bf7688f8a8db4bfa98ec369c14a909b7ef3ed39d56a73de2bb1b"
+  ],
+  "model.layers.18.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c9464ce8ff343e35862841feaef49afb3c7f48d1c2402d0bec257b8bdc773f55"
+  ],
+  "model.layers.18.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "ba7fac4a994dc43ebc656e52ba8a655daceda342a4fc0756bf05efc432a757e6"
+  ],
+  "model.layers.18.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "51f889d5be91d6e08d17b418c8c9964107c0ff12e8a7953ac73f65092eae9cc4"
+  ],
+  "model.layers.18.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c07454b0a4d0d5b1c9ae33a6b3ea80de1bb95d68b03decc95d068161e1b2a97b"
+  ],
+  "model.layers.18.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "0d49bee0a615d5933cbccf78b77bc6375dbeecbab839fc10598703e962d06b64"
+  ],
+  "model.layers.18.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "f745693a35f703cec72983bdeffb77607579ae2a32ffc900b760f9c5f660b6fc"
+  ],
+  "model.layers.19.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "3d633482277281acb5df9575057c6b080fa9d40c0496bb580edc865b3ddcdbd0"
+  ],
+  "model.layers.19.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "adc83b951da1ea9a9e336414db8fe1fb790f8365861fb63fe25b9c4cd3843c96"
+  ],
+  "model.layers.19.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "33987890a99535ed2c3b128f848fac74f8f2b6da822dad458c09705869c097d7"
+  ],
+  "model.layers.19.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "331f4af6bc98932fd04f33b93f772e1439fb746534316a1b5439f6c9c0233528"
+  ],
+  "model.layers.19.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "937a40c98c391bd760f30ae4393635595eec7f6a6d3645115bdef851b561c839"
+  ],
+  "model.layers.19.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "588adf54735431f794dd1e0f74f24b0b8fd9b699e1abb80bea518d6617389fe1"
+  ],
+  "model.layers.19.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "9afe5a610ac23fc10270b3ca66322e6cb2a631b99edede03734b3baa72d0589b"
+  ],
+  "model.layers.19.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "41fbd956bbbb7fb0409d295bb9a7deba9d61f6a8c65d9116f9efe4378285382c"
+  ],
+  "model.layers.19.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "2aab3a3ccc0ef487f6e1e580a0fd231e7b90190fa9abb3c284213bcebd6802f8"
+  ],
+  "model.layers.19.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "071677924177bfafe6bd09c7e999868de5e73e3d006357b4c136b056c926a2db"
+  ],
+  "model.layers.19.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "43447a4ceddb10851f8a2f94ed1f1ddce97bbaf33d0500bb7996043ac734fc63"
+  ],
+  "model.layers.19.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "aa5c78218b1667474b2c1875ba7b4bed13b5f66eb92a909b5573e47662d961c6"
+  ],
+  "model.layers.19.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "2ae4ee2f750107e959666ff94e4f109b21a243db47b95745a00e79f675ffb09a"
+  ],
+  "model.layers.19.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "1cb0ba159e6fd341d00ea4b32cec8c375f6205750b71cddb9da35c57195a6925"
+  ],
+  "model.layers.19.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "3d7fe30e8f25668f2cf20d9334ced28fe2e4dcfca72e65c959721215b34204f4"
+  ],
+  "model.layers.19.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d4a6c9ea1e3257c7f80fe286e2416023e27ed8126347e7dc6efe577f2190589b"
+  ],
+  "model.layers.19.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "7cb07d2fc0a34fd27d8118963aaf9857006399c44e69ec4845a7626c18134d7c"
+  ],
+  "model.layers.19.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "e5909d0646175224095ee34168329b477e92886c6c2a0c6ffa45c72f3a6d6046"
+  ],
+  "model.layers.19.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "187a3644b26d52c909ad852a5f7b7e8a59bd4d1e86e53551e6fdd83490c78fd4"
+  ],
+  "model.layers.19.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "ef1d2a897512a120094f45a46956deebcf7e66a4544d64e10b3860d9377c2e1b"
+  ],
+  "model.layers.19.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "dd0b97f1cb1a8b104fa7e563ee6d19b3af235dc1a9c39f2c0d6d35e304202a44"
+  ],
+  "model.layers.19.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "284db3a3bff3b54e2ed9ea3ea5d54e5317cd4ca3bd921431b5dcc5dbbc0c0c3c"
+  ],
+  "model.layers.19.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "8400b9365a4ccf6282e33bfee45d4a6b247f419b602d2f722ba0cb30eb0858a0"
+  ],
+  "model.layers.19.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3b5c34efc8cd8c89c1555392780b89849c3994609d6729473e0b7741ad5c7216"
+  ],
+  "model.layers.19.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "344de5a7070e81ecd806976a3d6bcde91ac6bb498f3a2e76abe733f3071e9f94"
+  ],
+  "model.layers.19.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "ca3b5a950478354d3f5de1de3a17cc8d7836b68be3c8cfb3663aa740583cd0c1"
+  ],
+  "model.layers.2.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "b7e555506efb980e5432098dd607434069bc21dbd92d496becf293640f471842"
+  ],
+  "model.layers.2.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "bf283f69d3ac163cd9d9cb1792734bac2c691433a6568489e7341cd7aa68ee16"
+  ],
+  "model.layers.2.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a02f847ba6e4a33d8fa6e2141d8a3f7af12c00436dfadab430fd798e4ff8e95c"
+  ],
+  "model.layers.2.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "799d636944032ab0e988d2b68ebfe2c41f228512c68872bd2bd698f866c0ba1f"
+  ],
+  "model.layers.2.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d99f0b5d0046f592509d6914b5464029685f5804ec0edbc665483b3d2bc609bf"
+  ],
+  "model.layers.2.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "7d00095adc44ee1f763401e068e7c0b0e09345afb480419f80524ff16faa1441"
+  ],
+  "model.layers.2.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "ce92620f4c603ecc6493f538444031ea1d2dd465a99b454ee5ba249e184b3f4d"
+  ],
+  "model.layers.2.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d569f6b7c4f45b7b5143c4c46ff3568857d3f265e4f8a5546b57d0e4ae541abc"
+  ],
+  "model.layers.2.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "0e47e7d9901864e343b0696d07adb8e93451a714c4f69cc4ccd26994e173da69"
+  ],
+  "model.layers.2.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "62e1c3c6f7ecc6a816f9d2afdf76ad3cffbed45b38c8b63e78cc97f32ddd65e0"
+  ],
+  "model.layers.2.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "90a32bacbe9115c05da2abed7bf53acd1c65dce0b583c7d7799596b334c11a73"
+  ],
+  "model.layers.2.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "b6c574d3a8795322e7289888a51049a85d38f875c9a7d22a40fc85d02be884ba"
+  ],
+  "model.layers.2.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1f1584a63318000f3b54c797bbb634e3c5e525a4828464a6226dc44ba4d3066b"
+  ],
+  "model.layers.2.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "9563fb27bdd8ad619c839e7ac6f2e2c49cc202584c286d49995e7263444ceec4"
+  ],
+  "model.layers.2.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "0902d2ab6e9925e4ba6af6e761bde80ecf681b31c749daaf98426b49f1e13c6f"
+  ],
+  "model.layers.2.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "155a9e174dd74a2a417c4d410a6985fbeb06f7de2210e9700a6caf02466fb73a"
+  ],
+  "model.layers.2.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "67d07d2bb624f6105f3b6826194e41c30381c2a31cbe1840ce316d7811b9aa3a"
+  ],
+  "model.layers.2.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "0b7bbd6ac3cc451b8ba8590c491a8b89768cfad14c680864b1f275b15ba162da"
+  ],
+  "model.layers.2.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "39cfec48704bf42939c0804f3213087d3f4ab51be5c47a5908957643200690cc"
+  ],
+  "model.layers.2.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9d1e224a2c3cef1fd70c6cb1579b2b2cc0a7935c29da728fdebcfd00db5cfbd9"
+  ],
+  "model.layers.2.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "0bf7f38b683a7b284cdb5134996609b32826e27b2f79294f4d7ad8c79cb63ca3"
+  ],
+  "model.layers.2.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "6cee4369859b1b46ba5ae6899ebc7da689e42208c053eded0066d97113265fff"
+  ],
+  "model.layers.2.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "b933c316528d1168d426c145cfdf8f510f52608c3aab70ebee0f04ac71343b4b"
+  ],
+  "model.layers.2.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1e6c550857fcdeb2e5cd119754dff11e0dd6f671783a12fbf1d1342528d7a095"
+  ],
+  "model.layers.2.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "a4c9d91361fd2ab6873c25638e251ce84118d931aa27402fafa08bda2cf4247f"
+  ],
+  "model.layers.2.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "242c44471ebec57cdadc687bd269758ab6c9208d72017c21edbba8d5b5d51210"
+  ],
+  "model.layers.20.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "8e9f20890f4c51742c86b166e47b31ed9e8a97b092e3ffa0865d8249ee4282b9"
+  ],
+  "model.layers.20.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "b65a9306849153b6c743b92099db33e777c0e5dc9896c199fd9f19cd370967db"
+  ],
+  "model.layers.20.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3419fadb20ed130c6086ffb092d8d4fbb67dd2c4d4c8264465a653789500b9a2"
+  ],
+  "model.layers.20.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "d4c00637381fc023437aacf541d0b452ce42e0fec18762aa75228a3544049d1c"
+  ],
+  "model.layers.20.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1ff9b26dcca9737bb55a06df8a36660315a39d44a031f287f761750a64f7bfa7"
+  ],
+  "model.layers.20.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "e64e67faf5bdd5114d809d325d50c0ad52dc117467bc8a5a94534c5c10da86d0"
+  ],
+  "model.layers.20.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "c748e87ac37ad0e0402cd28ab246e8128c82df04c6c1dd29c7146cf8f6473231"
+  ],
+  "model.layers.20.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "43f4af988498d5712a59322bfb7b65dee0160a3e38d360cb6144937e772036da"
+  ],
+  "model.layers.20.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "c6fa89501eb731b989b80e924cfdb697783ce317db750a3ce53446303d4e2d26"
+  ],
+  "model.layers.20.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "19c98bb1d95c9463790120677bc038e47e2475d381d994f4dd1d818c584ec97a"
+  ],
+  "model.layers.20.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "e4e09c39ab8c43235c58aaf793886a8d47e208e50e2495b540dd7b11e1862de8"
+  ],
+  "model.layers.20.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "a2dc6e865959098d50d7cc7c0857675843660f65c4de1c96e24c489e610531b0"
+  ],
+  "model.layers.20.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3973652e425cbdf1b00ccfd22d1293d3f7c80dc47a034d1620aaa60f16b8e104"
+  ],
+  "model.layers.20.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "f7986dd8cb71b4d4d335bbce081afc80c6c81118dcf8e60d1aece75744cdb148"
+  ],
+  "model.layers.20.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "bfb08c0c75798fd630f815313237f12f077d7c41534be3859ff329819b4edc89"
+  ],
+  "model.layers.20.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c1bf798198ebbf76b820512dec99fce3a24cb753cab46358d6bcb4f102ef2fb4"
+  ],
+  "model.layers.20.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "abeac797c337f8deeeefebb6c86983fc0b08bb2e8b7d40202920b016efddf8cf"
+  ],
+  "model.layers.20.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "388f8ca58f8e0f2693588ecd4b1a533f328cb04c962ddf6ce4fdb3297882f16a"
+  ],
+  "model.layers.20.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "943be9056a6acaf124dcdcf343d150484ffaef789e7cd54fd88ead65c032a95c"
+  ],
+  "model.layers.20.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1caa9be64307e51cb91533e12d8a37ddeb22fcd922115541a657e017c09c2084"
+  ],
+  "model.layers.20.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "aa227c2d5b681a56c375f2147caeadff3f24f5409d8a42c900dd561d068ec49b"
+  ],
+  "model.layers.20.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "5261c89bb3ab99ae650df791f6840d5c77292646106ff40baa33e76405cd9485"
+  ],
+  "model.layers.20.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "467141d1115f4a95d6efd7d85dd2456942debd717c59330eb275b27b8137ce1a"
+  ],
+  "model.layers.20.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "69667fad760c3b637a0c84d1df9036456dd3d5f05505564ced89849301cacc88"
+  ],
+  "model.layers.20.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "abdd85bc6ef720e46211f8cfc26c802c45754c75732059411f9fb28adf4d831e"
+  ],
+  "model.layers.20.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "092bdeea091315fd8443d1b27872bff8b626d6fede6f5295fa998b6923a96100"
+  ],
+  "model.layers.21.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "5323e2a2a967d21115d7e47c01bb582529319ae2bba7e023906ddbd94ab4a14f"
+  ],
+  "model.layers.21.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "e389733c4f1fb6987abbc4b0ca728a203cccf3bb3d9f5e31438a189965837b4b"
+  ],
+  "model.layers.21.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "b97e3d0a5b8895dc528c1888bd9fe108ac78f8c31cf4705e8d9101968ccb41b5"
+  ],
+  "model.layers.21.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "7ad6012f3d69613134bc457117bcece9b0404c0ce03d7017cbc67b98b7e3c874"
+  ],
+  "model.layers.21.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c9e6630532fc9e48684d29d7e440bb50e578d1139443db6606c7a826e7966d66"
+  ],
+  "model.layers.21.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "11742bab9059e1b97f2f4aa76b15decb688aee5785420e6f72eda40232ba64ca"
+  ],
+  "model.layers.21.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "437a148b6f71595b28b5bf68017719a557c9f21a4e0d1615cf56552088bbda42"
+  ],
+  "model.layers.21.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "74f771309b148fa02ba5b671cfc912dd78a8f24226e499e8ab7e7bba8785694a"
+  ],
+  "model.layers.21.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "3fbb11a71fd1181ef143899963c72cd1ed800c152eaa720c0d8324d191d3d15a"
+  ],
+  "model.layers.21.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "f5ccbe77bd9f41eba37eccf405deba6116ef5ceb28897a4b3fb66b4176982700"
+  ],
+  "model.layers.21.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "8e78d7ef262f6c066774ce0435b92066c0adf7951181f3cea281bd65a1d37553"
+  ],
+  "model.layers.21.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "940571ef2f4b60107feb1bbfcc3c89c7a9cdcd3375003425ea98a99064cc579d"
+  ],
+  "model.layers.21.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "72161b7527f27c99366e349895255004f3aa6265b616e03d1ae28d4a7a7c20e5"
+  ],
+  "model.layers.21.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "04301529830fb7c8a8fc977be70ebbfa6733ae2835442b3459a8ae6df5795a63"
+  ],
+  "model.layers.21.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "b687862f0f2ed02fb0458727d9ef706dd15820eebb559a4b37f733d242d8aae8"
+  ],
+  "model.layers.21.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "43f8b015990a5c5bade8868304ce17ad2af9101df0139d79f349f3a4f3edf7b5"
+  ],
+  "model.layers.21.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "95ce1ac772f086bd32e0bbe931f8e482068eb6d7484643b522d38e0dabb02b09"
+  ],
+  "model.layers.21.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "df97babc306b26f5cccfd920772289abfc41cb79ea6234691e273ce27f88439a"
+  ],
+  "model.layers.21.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "18ffe21a18c941ef6bbc215aa9b80f9607c5b4da77c63c0f790baa18b8a4f82f"
+  ],
+  "model.layers.21.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "556b01c0c9fb499ec870b71dfc76a5ebb4f234d84004e853f5259c33ead10dd2"
+  ],
+  "model.layers.21.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3f39f758235d04484c345cbee2af69e8e02cb809298707854f56e76c24944d6d"
+  ],
+  "model.layers.21.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "889a8e1510f19aab7f9110056db82b35da6683e7e7a7995688e3b61927976454"
+  ],
+  "model.layers.21.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "70a9c6ea5abfb1a7519dd5cd09a23bf0851654d5f0c1f6d16cd1922d2107d754"
+  ],
+  "model.layers.21.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "324e2336d366f1edb175d6897d0334e628c484275fe7187dd4eece4f3cc26371"
+  ],
+  "model.layers.21.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "d5d91d562d0d146e9f7bae86fbb143e8ff070c24900f8771177a2f97d9490269"
+  ],
+  "model.layers.21.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "1571823d6d96fe1a0475dae24c0c6bfe65b7a7272818733f1b867805763ad2ca"
+  ],
+  "model.layers.22.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "5d621e8ff0d2a2087ccab93fbae28cf65028bdf5ef961dadfcc2dcd4e5f4cb1d"
+  ],
+  "model.layers.22.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "2ae98145649e342d181eb00a1832a53c4633cbf3e289e8e2cf1a65731cf8f7e0"
+  ],
+  "model.layers.22.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c6e5d54655364356efe12e55f91e688470483824e4b50dfe1d5c1cb76a06ef81"
+  ],
+  "model.layers.22.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "76bd2102f975d666c969b0b7f104e0ea2fb7a59a399a01cdb7af53ecd067636f"
+  ],
+  "model.layers.22.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "31094f3a6d9dd35ecd6d401fb2f2031427b2aa8715c4d0da0809e82dbcf94eb9"
+  ],
+  "model.layers.22.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "a08d61edc62c6eff671c2befc5a482a94f4de9679e2c7a12f69be55c99feaa8e"
+  ],
+  "model.layers.22.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "94b35985fd79be7e7ea7cf799bc4d65cbed1c02af174669e9f5ba34454dc9876"
+  ],
+  "model.layers.22.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a308e70e63da5fcf47db628cd7d1aa6f06ee7d8d8739e18d1b1f64d4aefeaf8b"
+  ],
+  "model.layers.22.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "0ce3abffe738fb12bee1dc430e5460dc82b2801a0471c78a393984bb47add922"
+  ],
+  "model.layers.22.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "153f768ebb8b300592a02d13135d9a59e68f3e890e29df310b1ca56f356a0d7e"
+  ],
+  "model.layers.22.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "fdb0f5b5a915a2be67030c49fad7f3c4d5a3e892e4c60a469f07cb954e7949a2"
+  ],
+  "model.layers.22.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "eb343b617908654ccb39a02cf168ce5a164e108d93d2af2ad791f569fb43bfdf"
+  ],
+  "model.layers.22.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "7453c9d01dc96eff7666fc57ac66dc5cb51c2172819c393ac68252f086fe96b9"
+  ],
+  "model.layers.22.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "c4123a40883995653c6856f06b591229b44321480bf0b12224551b49fd15f1ee"
+  ],
+  "model.layers.22.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "1dac45df159d2813ea067ce1959639f3d6bd5acec0952d45b8699632d3fecf6a"
+  ],
+  "model.layers.22.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3906bd1079432b3bc161dd9811c90bf69941c539eae66b6d80f5cc33292c4398"
+  ],
+  "model.layers.22.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "62198f6ee9aef1c41377436fb2329ed9e86fce6b0a2629c1fc6929b7d5e2cd0a"
+  ],
+  "model.layers.22.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "cf5c2ff7175af731c98fdd330d2cd5e8302c4424564eb34767b116546323b3d7"
+  ],
+  "model.layers.22.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e593de372ea53d51aac45dab6fcccd3dd4d0533ad9f6cd6d76ad3ce73de83e47"
+  ],
+  "model.layers.22.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "86eaf37f4027cc22516b9815c77167ccff7b8da3316bb0d167921482449bcb2d"
+  ],
+  "model.layers.22.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "2651243bda547a53c5702f58e0f575872fcd575d4b998ac65902fe1cdfc4b8bd"
+  ],
+  "model.layers.22.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "dc362e33b651f7682a86a25743a7b47e9511977ce4f17e180674e8338b89348d"
+  ],
+  "model.layers.22.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "a6a5de96f007cbdb6365c59b8d2ca5c6be544cc38c2c64afa1b26e661c9142a1"
+  ],
+  "model.layers.22.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e34fb7653666b4345b9a25b54812631e2efb773408f4eecfe0617959bfbc4dc0"
+  ],
+  "model.layers.22.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "478ada3ad86f4fbfd58e43f40f0ec3969fd344f5d87113e02b3a3f8a5aa1dfbf"
+  ],
+  "model.layers.22.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "a180ec604ab15c48ed00eefbd7e218bebdcff2a5a0736e075585ea67c1b1e3e3"
+  ],
+  "model.layers.23.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "0e0925490ceb12080dff7d58d6a9654a6f00b19ae92d03d6bd42804470bdbfb3"
+  ],
+  "model.layers.23.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "ea39e8530f909e6b9ec4eee9dca3ec6738d963a5d7990f5ca4bdab9acbaf30c6"
+  ],
+  "model.layers.23.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "227bc365626fa36c6ba2a76bef61c6ac0e26ba300722499bfee69b281f22eb2c"
+  ],
+  "model.layers.23.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "8f8932dfa8cb623e8f0227cd3646de6e138fb9cd6a54bc7fa5f56d50d817ad1d"
+  ],
+  "model.layers.23.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "6ce8811d99dd32596ae253740e217165abc462e9e229e800518f009b76fce4f5"
+  ],
+  "model.layers.23.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "6dd58969d3fdf55ebf88893174d262c5db623bbf87645c02c521f1eaf8f9b204"
+  ],
+  "model.layers.23.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "c2ff5a2f0e975ad9bb2ff50e6269cb96f226ef67dfe1202a120432f053f85cff"
+  ],
+  "model.layers.23.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3c945a7ed3a52cb4157a2a8bb2a4b8794f06d9a9a3321bba480a83aa7bbaaf44"
+  ],
+  "model.layers.23.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "2350ad3e0c79fa7bb30b35989b959a3da3b2e534b8b25e4ec9170d7e13b3e508"
+  ],
+  "model.layers.23.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "dcd8f73968778a99fa395d94a1def1124cb0ad7d2436f4d70ddc563c627a43a5"
+  ],
+  "model.layers.23.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "255bd7ca4aedf4f55b72c37171be13022f7742ce035116aa30942c3ff15743cb"
+  ],
+  "model.layers.23.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "90941990755adcf1d5f1b3099a91e260f288712668107530c2bf563bf73c0ed2"
+  ],
+  "model.layers.23.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "351c1cf1aa4f76ff2f5ce0742e58b79ce2ab1dc75fdc1e263dfc6f9f4160327f"
+  ],
+  "model.layers.23.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "a651a1f8b544c2ce40c424e495931c7c79690c58d0fd38a7a9e86ec75d8ac461"
+  ],
+  "model.layers.23.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "e8f0d6244eaa8519d945134900059a8f3149817002184fc8502a15b33122dd54"
+  ],
+  "model.layers.23.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "be0744d4d41527286f5027f5f6bdd91f3a9d35d345102657c6229887ed37c989"
+  ],
+  "model.layers.23.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c2d993ea58b76167f04851fd738fcefbe0d46408f409a0ad1be7920cbf815fc3"
+  ],
+  "model.layers.23.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "c1b086815f511aed620c6a87d74da1b39facde2549cad9bee3cb5bda061db867"
+  ],
+  "model.layers.23.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "f4af4a05f2ddf1de499ae50a43ec37c5392d0120cb6ad666064f38c495ebe562"
+  ],
+  "model.layers.23.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "2c1698b03c290189ff660701c724a9ccd0c16ba6b445d5c0dc5cfb1254582a81"
+  ],
+  "model.layers.23.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "8ffd04d63c0b87f6400e274d135cf2fa29a5c8e79831530301fd457f9e86edd1"
+  ],
+  "model.layers.23.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "4b38c70df7421786f85d0c7f477c0cf5d19d11feec6929c0be865c891ae45d35"
+  ],
+  "model.layers.23.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "57b8cc9d549d4788bf1ed55e720c96a273102dda0652e98f3920c643d083012c"
+  ],
+  "model.layers.23.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "fb7485d86a89bc2b3c6e8f9797bab66c3c90816eb26385194f46257b6463aa0e"
+  ],
+  "model.layers.23.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "e1a9b3a4236303bf55728c508a20c423c7282c3da06d00b45be85d41dd185632"
+  ],
+  "model.layers.23.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "aa3e2d128a99549f7774a888520186668c9e3883b045058515ee344d9ab5ece2"
+  ],
+  "model.layers.3.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "e8dc6c4fbc3254d5df976c96b2d889341b4417b1f65a4cd202de0dd8d6bc5544"
+  ],
+  "model.layers.3.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "16328947f77557d48c9b4d3ce1b10651956939fac58be6e9c8836d77255fa5b6"
+  ],
+  "model.layers.3.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e97ae1bc3050c07290ae20dc13f9016fc0406818a4cc0b23438e9b3ab3af42b5"
+  ],
+  "model.layers.3.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "756b364df2b02aa7dc44f90702aaecae870bee9a2737170128a94e3ee83b3192"
+  ],
+  "model.layers.3.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "8618f053e41fe76ad15750963e806d1295cb3c3ec0335a50eea28a19fc142f84"
+  ],
+  "model.layers.3.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "3fa5b9566f322995a9a78161c74fed9f95d223a5489d7ab8840ee3aa497ad0a6"
+  ],
+  "model.layers.3.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "2d6b04f847206f5c62eea7cc13f07a0497bffb3e4861e1f11d6480163cc10e53"
+  ],
+  "model.layers.3.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a9ea27d1a221b0124c3e3a087d4502464a9c6ab1c7820b455fad2b6e506a9d1b"
+  ],
+  "model.layers.3.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "675db759ca335b6b264ba48fae74b21a171b8b39b6187ae27beb892e8d366d2e"
+  ],
+  "model.layers.3.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "6011bbfa23b9ac371625d057c7fb3bc49b23434fc0a6df50f85a785d608bfec9"
+  ],
+  "model.layers.3.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "eeb1fde171b3505d3a783c47e37e0fef71e6ef4a72fb6b79df2b29f66e8396f6"
+  ],
+  "model.layers.3.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "73812c820f54e62c5e2f7e371efb6960603e4fb2248f3f4eb0c0c7f095ee1ed3"
+  ],
+  "model.layers.3.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "f4ff38090620c81ff428db35c6d47eff65659cda33bf699692bada289af98d7b"
+  ],
+  "model.layers.3.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "174bb2e0182a0d7d047343e932b1a68070282bb150923192f057c3e2066657b8"
+  ],
+  "model.layers.3.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "8ed136c018fc2780c60c31fa47adc11883eb55383b24029a07519b713e18bad7"
+  ],
+  "model.layers.3.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "20ef273a5172fcecf56d62e869508d212b2603003b6b5b634c9271e7709db86b"
+  ],
+  "model.layers.3.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "e6086b4508033452e25993b693b61ec9292f17d1e4e011d8117497515619e348"
+  ],
+  "model.layers.3.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "0d1956df4e85648ee110fca483a3e6ca535d198d111f95228001c71103d8d6e2"
+  ],
+  "model.layers.3.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "10b79df954f29f3e03510968d4e4cae493c4256171acbbea6e430b9124a88d78"
+  ],
+  "model.layers.3.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d941fa9b08d7486741c54e0ac3e56f7a51c7eca630708e137de0ec044e69d202"
+  ],
+  "model.layers.3.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "1712983f2c99804e91f81db89ac21ba8e0c5a521c49b2a446c386b393ebc709c"
+  ],
+  "model.layers.3.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "b9eb21141e02e8056ea3d6df511a57709c93eab0dfde9400724582b959481a91"
+  ],
+  "model.layers.3.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "132d2c74b6d3c5055d9c4607e1dee7cbb44234c6b23f476ca9c1de69182993f2"
+  ],
+  "model.layers.3.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "01c44cf3fb0a6c2583e20acf1081d81cfd252d573f209407932724b9702a1bd6"
+  ],
+  "model.layers.3.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "8c0d13efaa8f82db71b73d5e0935e1cd75910ab4af62c995f4e90bb11d76f69b"
+  ],
+  "model.layers.3.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "86c459b20529a0fed837bc8f4d6cb331f5bb2691b1292b62447c88309d27f636"
+  ],
+  "model.layers.4.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "7f80f66e36e61b767dcc8cd2b684476947ef7eba4e074295c98ff4e346dbde4b"
+  ],
+  "model.layers.4.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "e1701ab8a190c5420815a191640370c5c61587ca8475ff87ebcc46c31012d5b2"
+  ],
+  "model.layers.4.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "86405927f8d5b7221a40320c5c320a6d354962034a6083e6302e92499eea8106"
+  ],
+  "model.layers.4.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "cb217dec84246e0c096e339b00d084d6927fa25f88f2d60385465c533caae1b1"
+  ],
+  "model.layers.4.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "bf56579978e457fa6ab10d5bdfe78ecb7491303954609c26334ab24d33bdb12a"
+  ],
+  "model.layers.4.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "491fdb9aacf37b16c4c77371a3e7903d58272e4322d8fe94d8b7edba7e381f3f"
+  ],
+  "model.layers.4.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "bded4082020d54c51b88832dfac30e77ae89a1446f3e891b93baa354b14dd129"
+  ],
+  "model.layers.4.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a803095f33fe176fd4778310b95c6bb4990e3a92478152674a8e81a4c48b28c3"
+  ],
+  "model.layers.4.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "784794dce1d6d5b28b79c0a773dd84a4862dde73d8ef8b4a40c5f4be14432b10"
+  ],
+  "model.layers.4.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "7a0ad61a1ca7f0260462bb375cd1a57ad4f5922ca89cd7520fac3c4d2082204a"
+  ],
+  "model.layers.4.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "97091cd5c685bd49d41bdaa2d8410f90f17d6ebc40b96bca411d5cde06d7ef0f"
+  ],
+  "model.layers.4.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "1d0e2c9ba68010f8699f7dc0eee9c5a29ccd097b4d26ed3940b7525d280bc03b"
+  ],
+  "model.layers.4.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "ea988fa2ee107c6c0bd483d87d4ee6211e28ee3a3a00e448c4f88654a6429a8f"
+  ],
+  "model.layers.4.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "4d3574670c73820065137de6af877432a7de75ec7f3910e36287f7696778889c"
+  ],
+  "model.layers.4.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "ca57051a3cb5d2e441601156562be1226c6263bc72f333abf3b3a42cba714ef5"
+  ],
+  "model.layers.4.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "8bc561b7303139d91dab720c3b8d8893a2e1ee93c08510cadff2da8da425bdaf"
+  ],
+  "model.layers.4.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "0de10ec53d36b356928a1317cdccad324bf4c23b6efa022f8da3164680484bd5"
+  ],
+  "model.layers.4.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "29287362d117ac03f65e0ee45cb2a2e8e7c3a7f8c3ee8a3af21e1cee3f4a98f7"
+  ],
+  "model.layers.4.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "3ecabc67d9e7701a1954838b63e6498980c541de8d7f92b302b39cd06cf76303"
+  ],
+  "model.layers.4.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "19cd132efb65db65a05cda17e2d5dbe5f8d7b3b42abdb9479c60ca9bad86df1e"
+  ],
+  "model.layers.4.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "ba4439bde058aea7b74b2a4198d5a4427334b3a86f0eb52841b94001657846ad"
+  ],
+  "model.layers.4.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "80f4ca1faede680ea8a91611c1acc8062d84782de33d8e6301567c901799d1a0"
+  ],
+  "model.layers.4.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "ad1dd8976b21e21b7f7436c583fd3294b0ecb4ecd6b8d35e00601060a05f6624"
+  ],
+  "model.layers.4.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "60856645726ca5bc5c08e74dee536ec7306a4b71caa89d66004a4c11d09b62fe"
+  ],
+  "model.layers.4.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "993636ffcc40a933788d888bdbb1d1114b9ed7961065bd93ffa6c3728e957d38"
+  ],
+  "model.layers.4.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "e6ef79b7f747404870d00058f9af80029fff1114f4124308175a28a9358e01eb"
+  ],
+  "model.layers.5.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "3b539d19971e23dfc1b1de40c0895f98ba77e1e7884b4d67a9a7f3baf00cda6c"
+  ],
+  "model.layers.5.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "2ed89d670eff192ca3dc8d71c5a67a3ae8120ebd0c9da2978d002f75906a5437"
+  ],
+  "model.layers.5.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d41fefd0c1a7c24f22c2fc2b845eb5599294daa04b25b5e558db502be5216645"
+  ],
+  "model.layers.5.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "f23ac0ffbc72d12f209d1a1919adf64494c73bee9fd53e5081dcd6c0d741f6b3"
+  ],
+  "model.layers.5.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "01b5ccfa5ff3e4a1dfd7932589779e17bd52618da7e3b96e94d0c5ed7928cfff"
+  ],
+  "model.layers.5.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "68c9954f53340f3434cbb7b3bca6cd5ae5a396c4f5d8f139bf5ec1f32f8de527"
+  ],
+  "model.layers.5.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "86c373b4f9a41bfb87e0221325295c16f646d3849646ac6e0f5a294ad7b491f8"
+  ],
+  "model.layers.5.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "240a45a20704bec491b160f2e934ab4c589b52eab63c96e8aad362657ed64cf3"
+  ],
+  "model.layers.5.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "777d40d2c471bfef3e82cc9995ed6330be11aa7659cb3ff9fc023f8c9c6f6dc7"
+  ],
+  "model.layers.5.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "d519d6b51946991aa48d828aea520094f7ac4e9e5f938367d05d7d798a95dadb"
+  ],
+  "model.layers.5.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "43e411419d15bef5cab0aab91ae110851a5df769f99704411011dbcf924af550"
+  ],
+  "model.layers.5.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "3acd9db37353d02cbac30ab022059fb7f65697cec56affc8a0af80f146c6d378"
+  ],
+  "model.layers.5.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "54eb16c2fae5eaf131f5719ba8f5b9b864ad3d6e950c0fb2d40c57fa5b4b51bc"
+  ],
+  "model.layers.5.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "1ab5b2359aeef26720292f338f299548ba8e0f32465bc57b564ad1532e11ac6b"
+  ],
+  "model.layers.5.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "d0e0c590c4e3fc02366662e9a5a431057030d2bfeb3d1fa9bd22ae2c3f7cf641"
+  ],
+  "model.layers.5.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "061eeba55df4d83043fcd9c5ced027c01f155be179e008241989b533feac2fcd"
+  ],
+  "model.layers.5.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d02ed3f3d5b669cc7b474465441061a8c95043945fdefbbf47fb666f839d66d9"
+  ],
+  "model.layers.5.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "3cdcfeb885b09f369217aba190dfbea099d08ecbf3749dabacf2d55c69f72ee6"
+  ],
+  "model.layers.5.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d42a6cae026357a6108ff78bc832dd0bbedd5473559820d33911b9bc7f471dfb"
+  ],
+  "model.layers.5.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "a13dd1a09f53246f14acdbc8ae451c5c96eb511285a267784530f86b230bf79e"
+  ],
+  "model.layers.5.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "c6714bc1cd391151fc74c1aa37784582230c1d76b7c534546b664fd0a3689c5c"
+  ],
+  "model.layers.5.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "d1e8763a77a4a25a57bb8d0b18d25443791dda6a85bf85a04916d5a07ee56b4c"
+  ],
+  "model.layers.5.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "ca99ad4ba506a6d0c6fd0fc68f7160160b8ad866b2dc071bf3fb069e81438845"
+  ],
+  "model.layers.5.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "5130cb62fe28f36d99e89ed1d3771feb11b0ae25e6d56f66b3ae5819393f4936"
+  ],
+  "model.layers.5.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "2369d130595f1cfcc7e128f46f079ac0ac37e540ccfc30d48c4a02323c39aba7"
+  ],
+  "model.layers.5.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "07924620b2523fe8ce2cfe1b780296909eeb1ced93c36c9fb0b639509c56bed2"
+  ],
+  "model.layers.6.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "679b97457af4dfbbd09f7a21ce8a18ea7a91efffb7360048d6ecd6d07e285cdd"
+  ],
+  "model.layers.6.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "9d9fa1535b4a51c1cf111667597c88743e9c2bb6b5011453cf4a4faadb9b6764"
+  ],
+  "model.layers.6.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "ecda53d629c6512b9d65ce007d993ee33c7c9e104d77ebf034f96892d44c13b7"
+  ],
+  "model.layers.6.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "407d2c2b722bcd76cdddd6539463cfb5488264e4487edda61d13061d41e6cdaa"
+  ],
+  "model.layers.6.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "31c51637098ab53da4e54f4cfe3a9b01c65199103d8b27968b0f5ced365ac08b"
+  ],
+  "model.layers.6.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "23a1df0711591a9667bec88477a6ca86eaf54795551300e20001076c391414ac"
+  ],
+  "model.layers.6.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "7da380258da5d96a8f0adff45b0ea1d172127420d763cefe27beec9c9a13361c"
+  ],
+  "model.layers.6.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "63ef36e9699471ab3d0f798a3e8881ee72f09599b12de6e0bb8a75754baaa979"
+  ],
+  "model.layers.6.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "7252a939da46de19654c6707f13693a899001c7aac67717b5f4bb117c4883db4"
+  ],
+  "model.layers.6.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "a48a033ba0ef53305bf89bed95f65e0d16dd001483dde24ddac0054b18af265c"
+  ],
+  "model.layers.6.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "c12b2c467aaabd9d0379eb3129e9aad3a7f16b3fd43e0945177fea880c3e9b94"
+  ],
+  "model.layers.6.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "b5e9627e09e9a89dd601223a5e5c7fa43a8dd571c9ab15f7b62685d78440f463"
+  ],
+  "model.layers.6.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "34dec3565827eb362a15d98f3a8c06b686f8ecc71716d1ae9d7916b757a20168"
+  ],
+  "model.layers.6.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "43429da78d1502a2aedeadf9d2d555f7d0c14f3828e72a9231329044aee2008c"
+  ],
+  "model.layers.6.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "4535bd74a996d1f6ccdb7ce6a8d477a3db8d6a56c0f9890c390791693d28ae45"
+  ],
+  "model.layers.6.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d6aa0253d97cb6454a06a024e877fa4f3634c9837629c8f3e23015d206b68b3d"
+  ],
+  "model.layers.6.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "4aa89945de1d8affd14ce9587e33e070187bbd1fabc659f454502d7c98b84965"
+  ],
+  "model.layers.6.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "fe90d27dca353a19494df6667223f52bba153d1289448be20c23e6295befbac0"
+  ],
+  "model.layers.6.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "2d4d8cfd867906e756c6b4413b4a29d09c2d3dec29d323cb138f1996d08aa6d6"
+  ],
+  "model.layers.6.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "6752c5b2c28c1720b4edfe44de1888d1ee155295d738325117619ede412ad115"
+  ],
+  "model.layers.6.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "4b191b41ffb1d5b234526e00c61138029545106ea059c0a7ef63d4eac0af2530"
+  ],
+  "model.layers.6.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "754c026692710362a0cd9f75147a6565d8c9606943fa989ac37db16136c3f22f"
+  ],
+  "model.layers.6.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "27d384638ed596d7f44f949548e88f33268ee18491b815fe1d7449f7c824acc4"
+  ],
+  "model.layers.6.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "288fcb0b9978627f78bfdecf7a66efb20a760f61abd48d0346f1abe7218798c3"
+  ],
+  "model.layers.6.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "3613d65260f638d3cfb658dbb0530654852b6f94030d1a0916bb2d7d4ad4d9bf"
+  ],
+  "model.layers.6.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "c88f08168ec081312470a439eb018331c3c7c3376911357e67479054e006bbd5"
+  ],
+  "model.layers.7.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "caf996d11add3254a95000df48d54a386effb45ae51a1263cfb700f5f74214ea"
+  ],
+  "model.layers.7.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "27f549f1eb2dc66a60fca27795d462cdf4da450f9d2d61b19e1b2e4e1405e394"
+  ],
+  "model.layers.7.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "fec3344abb60989c341a8185c6ab63951c210ee9cadc60b0dc4a40ec87cabeff"
+  ],
+  "model.layers.7.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "fb56c79c0d8c4f9238c04dc6bf41a4ad591fcbb4e72e3de52bd8b83ad4c8b7fd"
+  ],
+  "model.layers.7.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "13a3cae0dd11069aad106e269df5252b1c25fd326d63debe7a859b8a43fc21e3"
+  ],
+  "model.layers.7.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "1b72ccdd6ba1d15e8ff757269566ca0483a910dec9cbe31cb630ad7ff7483dfc"
+  ],
+  "model.layers.7.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "1b055374e1b721cf7dc4d8b249dd26b79e031b8afc32c0792ad9be09e8f8106a"
+  ],
+  "model.layers.7.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "b375bd120a1940576ee5324e0a031105026377a6e6521f9d019b38e425f56f40"
+  ],
+  "model.layers.7.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "f08cbac7042849babc2b0edd5c37611192c2ba5e6a02ddba1fb427777137b243"
+  ],
+  "model.layers.7.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "dd82ea482532ea9d135914de4d9c79672c8316172f5c1a60c9db9cd4940e8dcf"
+  ],
+  "model.layers.7.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "474a1fcccd9e32acec3e6dcb5653217b0a3dd18c6aba5d620a4e489781ee6641"
+  ],
+  "model.layers.7.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "70a2a89aff1d6e0889df3de59d52fa840462abcdbd975994b600f849419e908b"
+  ],
+  "model.layers.7.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "92699d0c423dad9b43e2139238a88f824f247d36751650455a4ba15371e04981"
+  ],
+  "model.layers.7.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "6c1a5a3c5c90d99f06b0089856b37e36355f75406da82a7a39c532392f1a2d1d"
+  ],
+  "model.layers.7.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "5d1e70e37f5a73bde74d14d3a79464a21433cdd856ea4f764c724b50d275a37d"
+  ],
+  "model.layers.7.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "24b44ad9c42995433db7e8e7611b487319c226e28f8126ebc9b6a1853febed2e"
+  ],
+  "model.layers.7.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "61217e1ed2d25a2bdfc5b7969b9d37df0ed707c033cfdb71f13fc977e87af5f5"
+  ],
+  "model.layers.7.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "caf389802e8e7a2e4686d639be39c948e694d7c7bf75ea4ffed05c108ff17f94"
+  ],
+  "model.layers.7.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9c1adc02fe1cb4461b2491e1c612b09cdece661073a91fecff95f12cedb002e9"
+  ],
+  "model.layers.7.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "bce3e673372b98222f195c4c98266a9e42dbe10e008be0c2bcc94057577cb661"
+  ],
+  "model.layers.7.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "5d5c4385142cd8c8e3d226975cc7e7de560ac4c68b57b9e27fba83f89fca3064"
+  ],
+  "model.layers.7.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "edaaafc845dbffed4bc0357f6edf937b7a0aafb8a4565aaa982577ae0864524c"
+  ],
+  "model.layers.7.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "516bbf7c3e144c9803ef9be2f6c8542512254015b3ba7992448f2b9e6ad6ccf9"
+  ],
+  "model.layers.7.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "2088347729e86ecfefdb51ad9296c63bf2a7a821aa3117d2e52107608cce2843"
+  ],
+  "model.layers.7.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "029c0f44c75ad0193aa521fe7cef1b73219e381139743fef67fca73886c21146"
+  ],
+  "model.layers.7.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "656b6eb5a94e11d7783aa6837cd51add0ea091178ceeb77b94ae51ce10603680"
+  ],
+  "model.layers.8.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "a5b617df698655052eb476fa0dae289c2da83d90bc714bb83f7c625f9a13ab52"
+  ],
+  "model.layers.8.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "86d747e6c915c5cf44b9bcd329c9df3763778304680c07704ee3081d4ed23cd4"
+  ],
+  "model.layers.8.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "78d703cb0c608cd1b5fd0309aeef20be6a14a4c85ed9a0d4a89c252fd6c24308"
+  ],
+  "model.layers.8.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "bbadad16c6af97d0e45715f5dc899332ec73e23d7085464250abf198174aaec2"
+  ],
+  "model.layers.8.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "674a0521824a81900f1a2956074d8af91e101c415a3b8fe44fe9f00242d2eda6"
+  ],
+  "model.layers.8.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "0c08ad1ef1c95d9b891df5324567ce9b43535a2c3eb31662a280e5bd0c3fa76f"
+  ],
+  "model.layers.8.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "15a3d086fae4949a8519aeee95918e22e9a3cb884aef4e24f94d0039c8fc17bb"
+  ],
+  "model.layers.8.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "554fb9be0a112b8048b766870ae3f79974288f44404b228ad0240d16241e8465"
+  ],
+  "model.layers.8.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "f08988f8b5dd6c27010bf60dd63fb8bad04d88985bd90ee63b9515e76ee44a66"
+  ],
+  "model.layers.8.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "3a522452cc448caf65153e1b4f15f8c1d3524583193b90fe2dd95848de277f6e"
+  ],
+  "model.layers.8.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "d429b676d4fffc13f7851e2a8ac50c6e81d95236c9fa52f833455f4f434c26ed"
+  ],
+  "model.layers.8.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "50287cbd5e5a90773342bd5ccb4dc2f561e366210b531378094e10b1cbb4383e"
+  ],
+  "model.layers.8.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "aaa7c1b50170c1ec81679bdbdec3c22bac4c2b6ab8e89d24ba5f4ed294cad1d9"
+  ],
+  "model.layers.8.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "be96a13a35d0588c247cd4d7f3260e3d53cd7103829a65bb8567bf3e1adc4f6c"
+  ],
+  "model.layers.8.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "fef9c69bfd7a726da63c47221333e7563c81cd644a00e844ab03c8b308d3b9bf"
+  ],
+  "model.layers.8.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "65c28eced62f490d1ea58d3766d758d9f2584e3bf980bfba6317aa5b8fcff7ce"
+  ],
+  "model.layers.8.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "8493b97c19a0c32dc9d788096c0517593452678746a3ad0e377de08bbc941e09"
+  ],
+  "model.layers.8.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "aa6edbe06529b0f2ca72ac3f61b979b65e16ac251ece5558fdcb22935b86cbec"
+  ],
+  "model.layers.8.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "921efed836e590a6c12e679d8373171748e39edc96e0a674bb9522c81199fb6d"
+  ],
+  "model.layers.8.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "93010f50e105f79e0b404a6ca74dcc9ca3ea787f35090c14df6b621873e43fe7"
+  ],
+  "model.layers.8.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "348cb037efe3ae26ef9e1f87939cfd84f82ca5c8af0d3f341161daea220036d8"
+  ],
+  "model.layers.8.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "e1a2026fe33d37753ee68426d54d423508f6cbca5042d4f1346cf00c30174b6e"
+  ],
+  "model.layers.8.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "333d544cc03a15ced1536143ff8e933e7989667fd0c8b11dc1aec18abc5786e9"
+  ],
+  "model.layers.8.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "93032f59063e069e04a9c33993c49d644542d54f1e792a71e38b789035cee422"
+  ],
+  "model.layers.8.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "c24718d31a4d879a176d6cb55a92abcf42d94de9e1b3fe2936c78c7c7c5a3e4d"
+  ],
+  "model.layers.8.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "5d041d0096ca9d075a952246cdfe412435e60779c75979542118bac418f58a82"
+  ],
+  "model.layers.9.input_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "83de9d6b01963e69f4347c0b343aafed733e4ce6d9d780fd73103c80787585c7"
+  ],
+  "model.layers.9.mlp.down_proj.suh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "5b54abdc3af3e0fa2efe9c616cea9850c8779a7afa48bf89f7487e326d3012dd"
+  ],
+  "model.layers.9.mlp.down_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "664cb290481c60638c2f82750deb72d5f46f3db3ed99bf44306b25a33c7deb0a"
+  ],
+  "model.layers.9.mlp.down_proj.trellis": [
+    "torch.int16",
+    [
+      304,
+      56,
+      64
+    ],
+    "f37b9669f79e1b9cab224440571c4fac05bc031cd8233f2b48528fa69496c228"
+  ],
+  "model.layers.9.mlp.gate_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "9e19327c84f09de4fe2df190a4a94fbed576510b19a3518142c46f4b3166aae7"
+  ],
+  "model.layers.9.mlp.gate_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "9fd924e715b8cef37702512bcd32c20f3495961d7ea7fe2f8011ed3f852f0f61"
+  ],
+  "model.layers.9.mlp.gate_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "9c1273bbed6ec61a77654c8dc35e8e83352a1056798c2b3833cdd0936b065c54"
+  ],
+  "model.layers.9.mlp.up_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "094639e5867c7768e32fe25b0d5b846e9526666b4da74ca88ffdf95d044af3fd"
+  ],
+  "model.layers.9.mlp.up_proj.svh": [
+    "torch.float16",
+    [
+      4864
+    ],
+    "8c1d2aca14ee063798b3c9a2b5a1252def5d84bf08fd24ba78229b793b190c07"
+  ],
+  "model.layers.9.mlp.up_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      304,
+      64
+    ],
+    "3e1c826950a92071698ca8f2ed1e9e43c3fb6a89b002e8a92a8aadc107ec413e"
+  ],
+  "model.layers.9.post_attention_layernorm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "58d50ec03ec3683616022560ecf82492ad23919baf53353dafc6282a3e72dccf"
+  ],
+  "model.layers.9.self_attn.k_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "854785a09b150bde2e81e635dc09edb44935a4c566b0101f9a6f2545a50cf0a8"
+  ],
+  "model.layers.9.self_attn.k_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "4cac6dc1c6297ec59071352b6b88668c5c85eec8c80fe2c5224c486fba31c4f6"
+  ],
+  "model.layers.9.self_attn.k_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "21952ca15fb9fbed10ca7f60eb514890d24dbd08f5880e74f529137c834d7059"
+  ],
+  "model.layers.9.self_attn.k_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "59748a35ba2df10dc2afa45da3cde8c7f6d384e40200b7ce727e5ff0435af099"
+  ],
+  "model.layers.9.self_attn.o_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "afafec015059bea610e278c4a6c0b97906c7edb008783678f50cab2298aad18b"
+  ],
+  "model.layers.9.self_attn.o_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "575ddf9e35397d51ed2a8cae6ea3920141b6a227d39958fbee166f5593c0393f"
+  ],
+  "model.layers.9.self_attn.o_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "53740a1e4bc03b87ee647248954aa0f22ec125153c19cc10346d19ac734b9534"
+  ],
+  "model.layers.9.self_attn.q_proj.bias": [
+    "torch.float16",
+    [
+      896
+    ],
+    "d461e70a1f57389e4ff5c569bdef63131f77b3b9c7a35139066911c97d777afa"
+  ],
+  "model.layers.9.self_attn.q_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "79f954316bc59586094fbe3836c022948502a5deb624be0c88c110ee0cb42afe"
+  ],
+  "model.layers.9.self_attn.q_proj.svh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "bd7a3b0acf0fb7b0ab0ccf5ec567ff026947bee3b8a6a6a2815b2d21601cd168"
+  ],
+  "model.layers.9.self_attn.q_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      56,
+      64
+    ],
+    "0f492496e3b0195ff2167e8f014eebbf3df61b8abb5eb5e18bece45dd69f6ce4"
+  ],
+  "model.layers.9.self_attn.v_proj.bias": [
+    "torch.float16",
+    [
+      128
+    ],
+    "7ed63a4ad40cdaf481855b1d746bf33dfb84612f085dfb9d33e4cd4c429d6fe2"
+  ],
+  "model.layers.9.self_attn.v_proj.suh": [
+    "torch.float16",
+    [
+      896
+    ],
+    "7c573c0ebe6c96c5f15f1df8671ee5c9632129132876b1691f2153eea935c4eb"
+  ],
+  "model.layers.9.self_attn.v_proj.svh": [
+    "torch.float16",
+    [
+      128
+    ],
+    "91d288adc7ea1333be8daa86cfb8077136276113f212cfdc502715b4712d4ead"
+  ],
+  "model.layers.9.self_attn.v_proj.trellis": [
+    "torch.int16",
+    [
+      56,
+      8,
+      64
+    ],
+    "7c750f32d692ee04f972b1b6fd4bfc2b49449781c36fefedde327d6fc1cfece0"
+  ],
+  "model.norm.weight": [
+    "torch.bfloat16",
+    [
+      896
+    ],
+    "875e9693a48e05580deb463587c4c4cab300de9aa97017c2d7c03d6301991716"
+  ]
+}

@@ -1,0 +1,28 @@
+# Qwen2.5-0.5B. Alternating whole decoder layers, equal scalar counts.
+target_bpw: 3.5
+head_bits: 6
+tensors:
+  "model.layers.0.*": 3
+  "model.layers.1.*": 4
+  "model.layers.2.*": 3
+  "model.layers.3.*": 4
+  "model.layers.4.*": 3
+  "model.layers.5.*": 4
+  "model.layers.6.*": 3
+  "model.layers.7.*": 4
+  "model.layers.8.*": 3
+  "model.layers.9.*": 4
+  "model.layers.10.*": 3
+  "model.layers.11.*": 4
+  "model.layers.12.*": 3
+  "model.layers.13.*": 4
+  "model.layers.14.*": 3
+  "model.layers.15.*": 4
+  "model.layers.16.*": 3
+  "model.layers.17.*": 4
+  "model.layers.18.*": 3
+  "model.layers.19.*": 4
+  "model.layers.20.*": 3
+  "model.layers.21.*": 4
+  "model.layers.22.*": 3
+  "model.layers.23.*": 4

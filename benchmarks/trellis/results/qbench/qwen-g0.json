@@ -1,0 +1,346 @@
+{
+  "board": 0,
+  "checkpoints": {
+    "half35": {
+      "manifest": "00272f17e2e97c146d5e40ae67f1a4113907902833c299c208c417dfd996f008",
+      "tag": "half"
+    },
+    "stock35": {
+      "manifest": "00272f17e2e97c146d5e40ae67f1a4113907902833c299c208c417dfd996f008",
+      "tag": "vanilla"
+    },
+    "stock40": {
+      "manifest": "31ec587ff2eb65258132d44723c4ca57d96d06cae5b4b8b8b23034ffd92de703",
+      "tag": "vanilla"
+    },
+    "whole40": {
+      "manifest": "31ec587ff2eb65258132d44723c4ca57d96d06cae5b4b8b8b23034ffd92de703",
+      "tag": "whole"
+    }
+  },
+  "distributions": 20480,
+  "files": {
+    "half35": {
+      "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+      "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+      "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "06d0e39e22b7a3a9fcb233f36764b60d8433463967d9f71613e7c2580f5168d0",
+      "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "stock35": {
+      "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+      "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+      "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "06d0e39e22b7a3a9fcb233f36764b60d8433463967d9f71613e7c2580f5168d0",
+      "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "stock40": {
+      "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+      "config.json": "e300d626af03ef4905efea4c7835435da1431906a6ade7c113ea81010307614a",
+      "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "4ed935d1334bf7c18f8ac23473a74c0cd46e570da4bef67f72e27f4f3d727c8b",
+      "quantization_config.json": "9765772ca3632d53eca097ed29062dd37be24e71ce8b9341ea8ac7d251e39022",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "whole40": {
+      "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+      "config.json": "e300d626af03ef4905efea4c7835435da1431906a6ade7c113ea81010307614a",
+      "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "4ed935d1334bf7c18f8ac23473a74c0cd46e570da4bef67f72e27f4f3d727c8b",
+      "quantization_config.json": "9765772ca3632d53eca097ed29062dd37be24e71ce8b9341ea8ac7d251e39022",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "model": "qwen",
+  "predictions": 20470,
+  "qbench": "e9e4b9f7b606638de03268b9ac3bd3d8a4f3408cc72d565b25eb67e77f0accc2",
+  "reader": {
+    "arch": "gfx1201",
+    "cuda": null,
+    "device": "AMD Radeon AI PRO R9700",
+    "extension": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+    "hip": "7.15.26333",
+    "override": null,
+    "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+    "torch": "2.11.0+rocm10.0.0"
+  },
+  "scores": {
+    "half35": {
+      "bpw_head": 6.017962685416416,
+      "bpw_layer": 3.5246029361263735,
+      "kld": 0.04932240769267082,
+      "kld_buckets": [
+        {
+          "conf_range": [
+            0.0,
+            0.25
+          ],
+          "mean": 0.0722925066947937,
+          "median": 0.04798700660467148,
+          "share": 0.2687011659145355
+        },
+        {
+          "conf_range": [
+            0.25,
+            0.5
+          ],
+          "mean": 0.05876126140356064,
+          "median": 0.03543675318360329,
+          "share": 0.28564453125
+        },
+        {
+          "conf_range": [
+            0.5,
+            0.75
+          ],
+          "mean": 0.050045762211084366,
+          "median": 0.024965042248368263,
+          "share": 0.16655273735523224
+        },
+        {
+          "conf_range": [
+            0.75,
+            0.95
+          ],
+          "mean": 0.03168250620365143,
+          "median": 0.01285241823643446,
+          "share": 0.12602539360523224
+        },
+        {
+          "conf_range": [
+            0.95,
+            1.0
+          ],
+          "mean": 0.005124479532241821,
+          "median": 0.0012002004077658057,
+          "share": 0.153076171875
+        }
+      ],
+      "kld_median": 0.02845650352537632,
+      "kld_p10": 0.0018013069638982415,
+      "kld_p25": 0.010575059801340103,
+      "kld_p75": 0.0550336092710495,
+      "kld_p90": 0.10177543014287949,
+      "kld_p99": 0.3576692044734955,
+      "ppl": 12.641771819218773,
+      "vram_gb": 0.2421962358057499
+    },
+    "source": {
+      "bpw_head": 16.0,
+      "bpw_layer": 16.0,
+      "ppl": 12.14342910416426,
+      "vram_gb": 0.920074462890625
+    },
+    "stock35": {
+      "bpw_head": 6.017962685416416,
+      "bpw_layer": 3.5246029361263735,
+      "kld": 0.04932240769267082,
+      "kld_buckets": [
+        {
+          "conf_range": [
+            0.0,
+            0.25
+          ],
+          "mean": 0.0722925066947937,
+          "median": 0.04798700660467148,
+          "share": 0.2687011659145355
+        },
+        {
+          "conf_range": [
+            0.25,
+            0.5
+          ],
+          "mean": 0.05876126140356064,
+          "median": 0.03543675318360329,
+          "share": 0.28564453125
+        },
+        {
+          "conf_range": [
+            0.5,
+            0.75
+          ],
+          "mean": 0.050045762211084366,
+          "median": 0.024965042248368263,
+          "share": 0.16655273735523224
+        },
+        {
+          "conf_range": [
+            0.75,
+            0.95
+          ],
+          "mean": 0.03168250620365143,
+          "median": 0.01285241823643446,
+          "share": 0.12602539360523224
+        },
+        {
+          "conf_range": [
+            0.95,
+            1.0
+          ],
+          "mean": 0.005124479532241821,
+          "median": 0.0012002004077658057,
+          "share": 0.153076171875
+        }
+      ],
+      "kld_median": 0.02845650352537632,
+      "kld_p10": 0.0018013069638982415,
+      "kld_p25": 0.010575059801340103,
+      "kld_p75": 0.0550336092710495,
+      "kld_p90": 0.10177543014287949,
+      "kld_p99": 0.3576692044734955,
+      "ppl": 12.641771819218773,
+      "vram_gb": 0.2421962358057499
+    },
+    "stock40": {
+      "bpw_head": 6.017962685416416,
+      "bpw_layer": 4.0246029361263735,
+      "kld": 0.025837436318397522,
+      "kld_buckets": [
+        {
+          "conf_range": [
+            0.0,
+            0.25
+          ],
+          "mean": 0.03832826018333435,
+          "median": 0.02483639121055603,
+          "share": 0.2687011659145355
+        },
+        {
+          "conf_range": [
+            0.25,
+            0.5
+          ],
+          "mean": 0.030969176441431046,
+          "median": 0.01793874241411686,
+          "share": 0.28564453125
+        },
+        {
+          "conf_range": [
+            0.5,
+            0.75
+          ],
+          "mean": 0.025716278702020645,
+          "median": 0.013235759921371937,
+          "share": 0.16655273735523224
+        },
+        {
+          "conf_range": [
+            0.75,
+            0.95
+          ],
+          "mean": 0.016068896278738976,
+          "median": 0.006569975055754185,
+          "share": 0.12602539360523224
+        },
+        {
+          "conf_range": [
+            0.95,
+            1.0
+          ],
+          "mean": 0.002509897341951728,
+          "median": 0.0005958860856480896,
+          "share": 0.153076171875
+        }
+      ],
+      "kld_median": 0.014513217844069004,
+      "kld_p10": 0.000881686806678772,
+      "kld_p25": 0.005493851378560066,
+      "kld_p75": 0.028283387422561646,
+      "kld_p90": 0.052472662180662155,
+      "kld_p99": 0.2001337856054306,
+      "ppl": 12.407528366028002,
+      "vram_gb": 0.2630244828760624
+    },
+    "whole40": {
+      "bpw_head": 6.017962685416416,
+      "bpw_layer": 4.0246029361263735,
+      "kld": 0.025837436318397522,
+      "kld_buckets": [
+        {
+          "conf_range": [
+            0.0,
+            0.25
+          ],
+          "mean": 0.03832826018333435,
+          "median": 0.02483639121055603,
+          "share": 0.2687011659145355
+        },
+        {
+          "conf_range": [
+            0.25,
+            0.5
+          ],
+          "mean": 0.030969176441431046,
+          "median": 0.01793874241411686,
+          "share": 0.28564453125
+        },
+        {
+          "conf_range": [
+            0.5,
+            0.75
+          ],
+          "mean": 0.025716278702020645,
+          "median": 0.013235759921371937,
+          "share": 0.16655273735523224
+        },
+        {
+          "conf_range": [
+            0.75,
+            0.95
+          ],
+          "mean": 0.016068896278738976,
+          "median": 0.006569975055754185,
+          "share": 0.12602539360523224
+        },
+        {
+          "conf_range": [
+            0.95,
+            1.0
+          ],
+          "mean": 0.002509897341951728,
+          "median": 0.0005958860856480896,
+          "share": 0.153076171875
+        }
+      ],
+      "kld_median": 0.014513217844069004,
+      "kld_p10": 0.000881686806678772,
+      "kld_p25": 0.005493851378560066,
+      "kld_p75": 0.028283387422561646,
+      "kld_p90": 0.052472662180662155,
+      "kld_p99": 0.2001337856054306,
+      "ppl": 12.407528366028002,
+      "vram_gb": 0.2630244828760624
+    }
+  },
+  "source": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "tokens": "bb463b7a1bdded53e1ce1121dddf2ae977314959b428eb0fce5fae5a66e672a8",
+  "vectors": {
+    "stock35": [
+      "d9f0e122cccdede013229237d04b5b72593adf5ed514a8fca924f26cb2774003",
+      "d9f0e122cccdede013229237d04b5b72593adf5ed514a8fca924f26cb2774003"
+    ],
+    "stock40": [
+      "891e30ad76cb8fbe8282c4c7e6f3379325041b4bea7cbf27e00a7fd4642ed470",
+      "891e30ad76cb8fbe8282c4c7e6f3379325041b4bea7cbf27e00a7fd4642ed470"
+    ]
+  },
+  "vocab": 151665
+}

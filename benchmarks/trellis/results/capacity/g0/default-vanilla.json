@@ -1,0 +1,506 @@
+{
+  "cases": {
+    "1-3inst-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "67488836bd32cc06783034e680ef220e074993a936b351f31193f3a56f5d22ad",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "763a561dc412784a408cc0e9bae30dc0af310f359360f66e87be8175f7a19d32",
+        "values": "ca7b7724c02199c1ff3e0ac161f3a647a36749e08f6c157dc07927e01aca0248"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 33554434,
+      "wave": 32
+    },
+    "1-mcg-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "570e0c4ce880169bbc6e5367b1906827df2ce8036c627119ad977deebb52bad6",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "6c5725e61dad3a7e7cda532b92f3e63eff21c2b88e4b75f7e16b978beadf4484",
+        "values": "ee52f8debcc5679bc1a0a9c0dda51cfb6633d3930f453a969488b05e4921eec2"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 33554434,
+      "wave": 32
+    },
+    "1-mul1-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "01e34dec96b420218174c34ea5430c3e2e17327d2d5646365dbc2837134b9371",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "ce0bba89216406b04a55fd84a1e9877e2adfc251b63ed1fff94836d7789a9c7f",
+        "values": "b4fc68fcf3b036c9250be8f1bdb01d294db68f7c97665e68be7a69a72962399f"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 33554434,
+      "wave": 32
+    },
+    "1-mul1-258": {
+      "allocated_bytes": 33817088,
+      "count": 521,
+      "hashes": {
+        "indices": "bd055ddc56d6f619955f0e64583fd1f488ab7edd3b64a5fc80651c19f5655b4d",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "4997ca2d4156c8c3cb5ae90f239d9bdc3b1101c6d7375375048a3a300211ba8e"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 33816578,
+      "wave": 32
+    },
+    "1-mul1-512": {
+      "allocated_bytes": 67109376,
+      "count": 521,
+      "hashes": {
+        "indices": "9ac84591ea5475aa4c82c9bb3183125bb5e18fa62a229f17588a373c20f929f9",
+        "input": "90df32912da1c6114033899852b3026253205c757dd89ec1bc50082940ff47c0",
+        "values": "7b0f3f241b9edf56202bd5a2d0ccfb6c7e544896a09b4f59a73e65959a1215d9"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 67108866,
+      "wave": 32
+    },
+    "2-3inst-256": {
+      "allocated_bytes": 134218240,
+      "count": 521,
+      "hashes": {
+        "indices": "6259f4a9e81bda82e2fcde6eda88f17adc5722bee4e44a67a19747143fc6f905",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "074050f3515236719249165eee8444b715e5cadadbe15d8b200afe9781b2114b",
+        "values": "86befce861948a5b9a664468186757ba23da001f6e864e0e225e49ccaea91ff8"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 134217730,
+      "wave": 32
+    },
+    "2-mcg-256": {
+      "allocated_bytes": 134218240,
+      "count": 521,
+      "hashes": {
+        "indices": "4c7081157792d5481dc1e846f5eea634f29d59b739813e21fbced8f27ae57f4b",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "77b6b362d98267182beb0ac9a7b67d8c047903b18fb30a737152e951ab785fee",
+        "values": "062cc5448232a796e793577eec85517bc889eafd887757577f3668db8d164e86"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 134217730,
+      "wave": 32
+    },
+    "2-mul1-256": {
+      "allocated_bytes": 134218240,
+      "count": 521,
+      "hashes": {
+        "indices": "8008c281a2f85399f670d67d9eab92006b5e494125add8f2e36330681095fedf",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "200d01b17c356bf2c880c37e3d9c76865d0a3d0d8d0b34f1cd04653a8f82e859",
+        "values": "d0fe2862f552b07f6132495413a562fee9e4acb2134cdedf03a2d70175d6ae0a"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 134217730,
+      "wave": 32
+    },
+    "2-mul1-258": {
+      "allocated_bytes": 136315392,
+      "count": 521,
+      "hashes": {
+        "indices": "9f57fa46415e5e0a5299387369b1305fe3ed3ed0f3f96fae955bc72328a9154f",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "e74c857aee3d38f00c29f4a1a10eccfe82897408ab8dab12022dfc35049ffa65"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 135266306,
+      "wave": 32
+    },
+    "3-3inst-256": {
+      "allocated_bytes": 134218240,
+      "count": 521,
+      "hashes": {
+        "indices": "9af978e4e52d4b6cb1a2a43946765c0ac7e48cb1e92a6ea38c33a7fecd8141b8",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "178cf162299f66d39dfaabba3a7abb4c894f907367348582ecb5242858d1ce3d",
+        "values": "b5316f9d92fc945500f64b0371479229ff7325b6d965093443d9cb9ce70f249a"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 134217730,
+      "wave": 64
+    },
+    "3-mcg-256": {
+      "allocated_bytes": 134218240,
+      "count": 521,
+      "hashes": {
+        "indices": "c8972a294d6c5bc468903856530d3444d49467cd773f806fe700442bad74c57c",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "b6d1bcc6d9809d4b529c78d95e29a6fe1072d6c9f563ef657eab57cfa76760f9",
+        "values": "2ae1d7bd25109494c0b701aa521b137d53afdbf63af4ccfa846d772941adf69a"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 134217730,
+      "wave": 64
+    },
+    "3-mul1-1024": {
+      "allocated_bytes": 536871424,
+      "count": 521,
+      "hashes": {
+        "indices": "e314e38ba997142a565c3ff2dfeb3b853bff8cac4235fa211cd71884635d2e6b",
+        "input": "aa25f05957b3972b20ea31c905db430b9eebf5d1e1328301bb49f01ed4474cc0",
+        "values": "cf7f43427db5369dca593c31bf5a3a9b303783d2497fc02f5325373e68a313eb"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 536870914,
+      "wave": 64
+    },
+    "3-mul1-256": {
+      "allocated_bytes": 134218240,
+      "count": 521,
+      "hashes": {
+        "indices": "1582bbb46b44074be471ad215d3b6072be28062fba6a0dd7152e52863ed143ab",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "f1f80c81865bf82db4f4bf8165d766b5a9222a58c887b20d3e23b4966c17c355",
+        "values": "1e5a29a306e4cd68145d8cbcad4ff62ea0f93ecaeaccbb885db8520951b05e53"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 134217730,
+      "wave": 64
+    },
+    "3-mul1-258": {
+      "allocated_bytes": 136315392,
+      "count": 521,
+      "hashes": {
+        "indices": "6ececb72dee0af3a7175234621e365cb5bbf213b9740c2e760183735c0350afb",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "1f7c23b9a96029e19f5b46cb0d96d49d5193af47b41ce4e75a12d789144a6b08"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 135266306,
+      "wave": 64
+    },
+    "4-3inst-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "78417b62f3a3904a84172b39411336e8c5d2f3f3fef9fe3c8465eec028047964",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "aba550eec88eeb2cae13dcc60a7026a6fd7b82721bb827525fc8f391550a4c8d",
+        "values": "6b0ee88ee27cbd012ab40f8ee36f6798a04ad9bab55ae069f193af988a738991"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 33554434,
+      "wave": 32
+    },
+    "4-mcg-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "e07d1ba785b07fe9ddf5830369f3c5b56b80cd706c875f13c8dcae59f71c269b",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "d95c6647f73c7328e1518d86f0629c198aa1c11634855f256cd6fd7820d46157",
+        "values": "01a1b922f67b3d2775be37af6b917e9c3eee9da9c2a90145fa3b62e38c3f9467"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 33554434,
+      "wave": 32
+    },
+    "4-mul1-256": {
+      "allocated_bytes": 67109376,
+      "count": 521,
+      "hashes": {
+        "indices": "44445e4ba341762f9782180c617255b895a827f8748db39cc97fd59f077f3b79",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "40af08d3dae6aa96a5bf3b9528ab9c690a662bc1876cc37b61fade55fba1d29e",
+        "values": "89bd9d7d9a7f0da814a7209aa7447a6e4ec94fb0858ed6a45030f35eb31004d9"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 67108866,
+      "wave": 64
+    },
+    "4-mul1-258": {
+      "allocated_bytes": 67633664,
+      "count": 521,
+      "hashes": {
+        "indices": "519d9e1d04716453c6a179e583b073556f244ffecc04ec89d320d64e2414e165",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "c8690435df357898fdf829488ee031e0d8f35c62772afbbb1fc256c8a41f8da1"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 67633154,
+      "wave": 64
+    },
+    "5-3inst-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "b23f6e047bdee076436a84132d728f20e99a260483af6de08c2c08c1d4747e11",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "7f8b9d65bd67c30faf51637d02180cf5c6acc2efa754e60153572c9a257d97cc",
+        "values": "c1d4b9a90e3115a8e8ad5b49da7907c5662b748c8766c7bbf954529caa78cb5f"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 33554434,
+      "wave": 64
+    },
+    "5-mcg-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "57a95caa9910bf79a1bd95eb0ea29cc9a5c8c36269e4372966751c0698166f01",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "4d1c5c6a4675a63b48963156d5d76a5619e463b874bb50236ba6c908f53fc4d4",
+        "values": "5e2a8dd765bdf3aa87693cdcd3d241542b0d3ee4d28ced043f42c917a8e914a8"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 33554434,
+      "wave": 64
+    },
+    "5-mul1-256": {
+      "allocated_bytes": 33554944,
+      "count": 521,
+      "hashes": {
+        "indices": "2bd5888e8f6e268947edbf398c88dd25936a3d16e51e985246499192fc8edb85",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "a73938b3e7a8bd32d12ec69811c71f7b40be229d83e5b82d702c60948f365e40",
+        "values": "08ca61535026c64f001898c6d3d45a45458e326656d3ecf8adfb30f8eca32499"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 33554434,
+      "wave": 64
+    },
+    "5-mul1-258": {
+      "allocated_bytes": 33817088,
+      "count": 521,
+      "hashes": {
+        "indices": "597f2d3d89076f081b7f755ca044f1e18ace47e286f77b456eb8a86e3e724d80",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "75c9643cfb2b83576168b18444e8952fff9c309020ab4158b09399cf1969dae5"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 33816578,
+      "wave": 64
+    },
+    "6-3inst-256": {
+      "allocated_bytes": 135266304,
+      "count": 521,
+      "hashes": {
+        "indices": "aa3b424f8f9db368f16fae13844024315b2989f29c7f251bf9393c0350b0f02e",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "5e98f3af64b5386165f79a51ab3ad050d03a29bf7f07827ed704b552c7fcb749",
+        "values": "5a5b9c60957d405b7799b4910bcd0730f6af602e347dc8aa0fd2769d06bcb58a"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 135266304,
+      "wave": 64
+    },
+    "6-mcg-256": {
+      "allocated_bytes": 135266304,
+      "count": 521,
+      "hashes": {
+        "indices": "23382f4ba6852f47392e397d609ab6e67ec871ad0c17f3b9aba71ad1f043231b",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "75ceca72e27293b3e62d1ac93f431dbd3673d3cc8a874be0ca17f5c313791740",
+        "values": "693cfbf8aac62372003e08a1fbca2951177f2e765d6a0f44e5b29f9927e23adc"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 135266304,
+      "wave": 64
+    },
+    "6-mul1-256": {
+      "allocated_bytes": 135266304,
+      "count": 521,
+      "hashes": {
+        "indices": "692f976858e740592dc9745a2a02b6131577845647e8d5955def6d2be327a8e1",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "020ec4ff6bc521709e92dc3cd27c58dad126524e68dd2b5867d95ff02dc79de2",
+        "values": "2f3e690d0e2f954d62f539090718460129314e209cddb0e7bab1fd2de8b341f2"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 135266304,
+      "wave": 64
+    },
+    "6-mul1-258": {
+      "allocated_bytes": 137363456,
+      "count": 521,
+      "hashes": {
+        "indices": "cf040e12abe992999daf5cbe4cbd94117b7148f8c5daab336b6548c62566e004",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "2295b4cb199ec26f59f8b8478ed81b47a9ecc7bc15769fdf62cb22dceea38420"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 136314880,
+      "wave": 64
+    },
+    "6-mul1-4096": {
+      "allocated_bytes": 2148532224,
+      "count": 521,
+      "hashes": {
+        "indices": "202bfd0cc4d36e708845abcd864524ded060a459df2690b5fc74fab70e9e18dd",
+        "input": "15e93c220548f5717c68b9c6533bed48452c38db8038fb7fe0bad7891b0156e4",
+        "values": "458152c4262a0b1de6ccd0d44bc179a897aa7b09d975fdd54c718f0ec7f5b22d"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 2148532224,
+      "wave": 64
+    },
+    "7-3inst-256": {
+      "allocated_bytes": 4194816,
+      "count": 521,
+      "hashes": {
+        "indices": "de5260d5a2c112e728819bd2fd827c9118d684cadcf2dee3534cd03f77c1df3c",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "f59226cfa85cf591da0019e3192b4cbd2eb0c5d46247ad99f61bab9803b6cf8e",
+        "values": "169097d6ee95bdaae947f0f49fc7a9ba0b4f6a3fa09c8e611d46e97ca09cbbf8"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 4194306,
+      "wave": 32
+    },
+    "7-mcg-256": {
+      "allocated_bytes": 8389120,
+      "count": 521,
+      "hashes": {
+        "indices": "a075374a0eadc0fc5f7f87bbfd70de73f3027c704b10678c6f972a7dab76436c",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "ec41cfe5f1654115ac3f52d78340341caa5cfa57b3efcb9727e4299271fb03aa",
+        "values": "410037780f98a70a2f5a59137f5534673b0cabc84dad604abe33ad0ea9972d5b"
+      },
+      "optimized": true,
+      "rows": 64,
+      "scratch_bytes": 8388610,
+      "wave": 64
+    },
+    "7-mul1-256": {
+      "allocated_bytes": 67633152,
+      "count": 521,
+      "hashes": {
+        "indices": "ddb2dcfaf262b916815fde93811b813e05b620973139a7ce8d8c653d9b4e1a0e",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "e91e6f42656344c89ddae34600d0c8077465482d74fa3ad9bd374edffeca5c1e",
+        "values": "c2590d927117db63775cd96bdeb02d16d5ea292967105d3520bc24daefb748d0"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 67633152,
+      "wave": 96
+    },
+    "7-mul1-258": {
+      "allocated_bytes": 68157440,
+      "count": 521,
+      "hashes": {
+        "indices": "1cc5751f4df168a64ea8eedbbd458b02b3e63269d2cdf589d9e476c388d32ea3",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "160ceeaf3f12ff454160f956f7608c25e497fd2be8389e4a32212102242463d6"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 68157440,
+      "wave": 96
+    },
+    "7-mul1-4096": {
+      "allocated_bytes": 1074266112,
+      "count": 521,
+      "hashes": {
+        "indices": "324febe108ccd795d7e0f55c8a6113cbffbdb9b4e0599469e363ae11cd655d54",
+        "input": "15e93c220548f5717c68b9c6533bed48452c38db8038fb7fe0bad7891b0156e4",
+        "values": "56ee562708975fe4ff058b09d554233b6af4692805a326f3ab8d90a848b2effe"
+      },
+      "optimized": false,
+      "rows": 256,
+      "scratch_bytes": 1074266112,
+      "wave": 96
+    },
+    "8-3inst-256": {
+      "allocated_bytes": 2097664,
+      "count": 521,
+      "hashes": {
+        "indices": "2e6afeb230bb5519b3a7c89f6539c90cf7012cdff2107624d784645ccacdceb4",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "c74d9485dea1c50d88c70953b7fb99d449d13043620eaf6d586a591b9a61c25e",
+        "values": "b8b39f668da2bad9c1bc657001245fd132c41835fdd4f91f69972321a3e4fb29"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 2097154,
+      "wave": 32
+    },
+    "8-mcg-256": {
+      "allocated_bytes": 2097664,
+      "count": 521,
+      "hashes": {
+        "indices": "fc18657cae841281e17c1024c193553ec1bb8aed834a369d5aa7de5d41a8e19b",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "159b5330bbeda5aeca4fae5fd45806bb3d1b749f66aca120e01ba689bd13b35d",
+        "values": "3e6a2debebcceef15e8c99d23ebbc2315605bd67e213bc1727b5ef95663a4dd8"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 2097154,
+      "wave": 32
+    },
+    "8-mul1-256": {
+      "allocated_bytes": 2097664,
+      "count": 521,
+      "hashes": {
+        "indices": "40f5e11d614cd3c2f48be4e164277e6ccc4ec3b045de521de033b786b9eb617d",
+        "input": "3f1ff329336056f7cde874d1e5685fa819db94a98b5224eaca506bc7cd4669a4",
+        "packed": "ad3dbfe275ecca98912ee33ec206f92def624f5a15b2f5994587b7022042d869",
+        "values": "36d206de60982a7a97b5764e4a16c0a978ec7a4db493f1507598ea1d18679928"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 2097154,
+      "wave": 32
+    },
+    "8-mul1-258": {
+      "allocated_bytes": 2114048,
+      "count": 521,
+      "hashes": {
+        "indices": "f61e62337580ac0c5cfa8bdfd95efe1c0007baadf0d274915d558d5c1c24962a",
+        "input": "15f4b011f0b095593aadc136bc075806f9642632a90cff7ac52197a588e2a466",
+        "values": "f467d67c8626866f260dde565593bf48b4519f674ec4eb3506d988847f68e041"
+      },
+      "optimized": true,
+      "rows": 32,
+      "scratch_bytes": 2113538,
+      "wave": 32
+    }
+  },
+  "environment": {
+    "arch": "gfx1201",
+    "cuda": null,
+    "device": "AMD Radeon AI PRO R9700",
+    "extension": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+    "hip": "7.15.26333",
+    "override": null,
+    "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+    "torch": "2.11.0+rocm10.0.0"
+  }
+}

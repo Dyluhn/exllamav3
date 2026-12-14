@@ -1,0 +1,184 @@
+{
+  "checks": {
+    "baseline_repeat": true,
+    "candidate_repeat": true,
+    "cross": true,
+    "logits": true
+  },
+  "mode": "g0",
+  "quality": {
+    "01-half": {
+      "baseline": {
+        "nll": 2.6194466034516974,
+        "perplexity": 13.728124385936729,
+        "target_log_probs": "2d1d29bff33ddbb4310f4b606b9f943664887de3dfbd64f0fa6ae7f56685e903"
+      },
+      "candidate": {
+        "nll": 2.6194466034516974,
+        "perplexity": 13.728124385936729,
+        "target_log_probs": "2d1d29bff33ddbb4310f4b606b9f943664887de3dfbd64f0fa6ae7f56685e903"
+      },
+      "different_logit_rows": [],
+      "files": [
+        {
+          "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+          "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+          "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+          "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "model.safetensors": "86af004f2eb267701fea9a30fd5c0244b8a62e9df8b2c41a35c1d8a50e8169a3",
+          "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        {
+          "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+          "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+          "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+          "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "model.safetensors": "86af004f2eb267701fea9a30fd5c0244b8a62e9df8b2c41a35c1d8a50e8169a3",
+          "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "length": 2048,
+      "logits_checked": 31060992000,
+      "predictions": 204700,
+      "reader": {
+        "arch": "gfx1201",
+        "cuda": null,
+        "device": "AMD Radeon AI PRO R9700",
+        "extension": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+        "hip": "7.15.26333",
+        "override": null,
+        "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+        "torch": "2.11.0+rocm10.0.0"
+      },
+      "rows": 100,
+      "tokens": "cd96f2f0ace43c47630c8e3a523c09cebf4c8f2bf3ee5b4d916d83fad0180734",
+      "vocab": 151665
+    }
+  },
+  "records": [
+    {
+      "files": {
+        "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+        "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+        "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "model.safetensors": "86af004f2eb267701fea9a30fd5c0244b8a62e9df8b2c41a35c1d8a50e8169a3",
+        "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "folder": "00-vanilla",
+      "options": [
+        "-b",
+        "3.5"
+      ],
+      "rates": {
+        "3.5": 357826560,
+        "6.0": 136134656
+      },
+      "revision": "813d9d3f13379770e260b9178a465fcb75ddf6fc",
+      "seconds": 267.51269642304396,
+      "sha": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+      "tag": "vanilla",
+      "tensor_count": 798,
+      "tensor_manifest": "2699e88ebfe85f4a3436d5e02ac5c1ed61fc72437b55e0309451797af25d3826"
+    },
+    {
+      "files": {
+        "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+        "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+        "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "model.safetensors": "86af004f2eb267701fea9a30fd5c0244b8a62e9df8b2c41a35c1d8a50e8169a3",
+        "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "folder": "01-half",
+      "options": [
+        "-b",
+        "3.5"
+      ],
+      "rates": {
+        "3.5": 357826560,
+        "6.0": 136134656
+      },
+      "revision": "e51947f499150f9e13edd8e636b2f6c48b42fe99",
+      "seconds": 165.69007202598732,
+      "sha": "c0547d894722b50e971822de061776a9da28207fe9626ce798b0c674d1978df6",
+      "tag": "half",
+      "tensor_count": 798,
+      "tensor_manifest": "2699e88ebfe85f4a3436d5e02ac5c1ed61fc72437b55e0309451797af25d3826"
+    },
+    {
+      "files": {
+        "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+        "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+        "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "model.safetensors": "86af004f2eb267701fea9a30fd5c0244b8a62e9df8b2c41a35c1d8a50e8169a3",
+        "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "folder": "02-half",
+      "options": [
+        "-b",
+        "3.5"
+      ],
+      "rates": {
+        "3.5": 357826560,
+        "6.0": 136134656
+      },
+      "revision": "e51947f499150f9e13edd8e636b2f6c48b42fe99",
+      "seconds": 167.90278764499817,
+      "sha": "c0547d894722b50e971822de061776a9da28207fe9626ce798b0c674d1978df6",
+      "tag": "half",
+      "tensor_count": 798,
+      "tensor_manifest": "2699e88ebfe85f4a3436d5e02ac5c1ed61fc72437b55e0309451797af25d3826"
+    },
+    {
+      "files": {
+        "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "README.md": "3c93cbc9f60417337fcbf093da872007586b9d886b0f0187f21aec35b869616a",
+        "config.json": "64c529e4063fa5db81956bea97d66be4249ef7c86cee5eea076aaf402a36a2bf",
+        "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "model.safetensors": "86af004f2eb267701fea9a30fd5c0244b8a62e9df8b2c41a35c1d8a50e8169a3",
+        "quantization_config.json": "9d4db3caa782f3fb0c634adf46b3e0235e3a26224b9ad3e5c6e89edcbe144fa7",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "folder": "03-vanilla",
+      "options": [
+        "-b",
+        "3.5"
+      ],
+      "rates": {
+        "3.5": 357826560,
+        "6.0": 136134656
+      },
+      "revision": "813d9d3f13379770e260b9178a465fcb75ddf6fc",
+      "seconds": 271.9164099919726,
+      "sha": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+      "tag": "vanilla",
+      "tensor_count": 798,
+      "tensor_manifest": "2699e88ebfe85f4a3436d5e02ac5c1ed61fc72437b55e0309451797af25d3826"
+    }
+  ]
+}

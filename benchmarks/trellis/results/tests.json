@@ -1,0 +1,203 @@
+[
+  {
+    "build": "all",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 47,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "all",
+    "device": "g0",
+    "mode": "default",
+    "passed": 779,
+    "skipped": {
+      "CUDA-only test": 197
+    }
+  },
+  {
+    "build": "capacity",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 40,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "capacity",
+    "device": "g0",
+    "mode": "0",
+    "passed": 641,
+    "skipped": {
+      "the K = 6 LUT specialization is not dispatched on this device": 1
+    }
+  },
+  {
+    "build": "capacity",
+    "device": "g1",
+    "mode": "default",
+    "passed": 729,
+    "skipped": {
+      "CUDA-only test": 197,
+      "the K = 6 LUT specialization is not dispatched on this device": 1
+    }
+  },
+  {
+    "build": "familyfinal",
+    "device": "g0",
+    "mode": "default",
+    "passed": 779,
+    "skipped": {
+      "CUDA-only test": 197
+    }
+  },
+  {
+    "build": "fast",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 35,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "fast",
+    "device": "g1",
+    "mode": "0",
+    "passed": 666,
+    "skipped": {
+      "the K = 6 LUT specialization is not dispatched on this device": 1
+    }
+  },
+  {
+    "build": "fast",
+    "device": "g1",
+    "mode": "1",
+    "passed": 667,
+    "skipped": {}
+  },
+  {
+    "build": "fast",
+    "device": "g1",
+    "mode": "default",
+    "passed": 755,
+    "skipped": {
+      "CUDA-only test": 197
+    }
+  },
+  {
+    "build": "guard",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 35,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "guard",
+    "device": "g1",
+    "mode": "default",
+    "passed": 727,
+    "skipped": {
+      "CUDA-only test": 197,
+      "the K = 6 LUT specialization is not dispatched on this device": 1
+    }
+  },
+  {
+    "build": "half",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 35,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "half",
+    "device": "g0",
+    "mode": "default",
+    "passed": 727,
+    "skipped": {
+      "CUDA-only test": 197,
+      "the K = 6 LUT specialization is not dispatched on this device": 1
+    }
+  },
+  {
+    "build": "stable",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 47,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "stable",
+    "device": "g1",
+    "mode": "default",
+    "passed": 748,
+    "skipped": {
+      "CUDA-only test": 197,
+      "the K = 6 LUT specialization is not dispatched on this device": 1
+    }
+  },
+  {
+    "build": "suite",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 52,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "suite",
+    "device": "g0",
+    "mode": "default",
+    "passed": 784,
+    "skipped": {
+      "CUDA-only test": 197
+    }
+  },
+  {
+    "build": "vanilla",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 35,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "vanilla",
+    "device": "g0",
+    "mode": "default",
+    "passed": 724,
+    "skipped": {
+      "CUDA-only test": 197,
+      "the K = 6 LUT specialization is not dispatched on this device": 1
+    }
+  },
+  {
+    "build": "whole",
+    "device": "cpu",
+    "mode": "selected",
+    "passed": 35,
+    "skipped": {
+      "no lfm2.5-8b-a1b mul1 ladder checkpoint under <model root>/lfm2.5-8b-a1b/exl3": 8
+    }
+  },
+  {
+    "build": "whole",
+    "device": "g0",
+    "mode": "default",
+    "passed": 749,
+    "skipped": {
+      "CUDA-only test": 197
+    }
+  }
+]

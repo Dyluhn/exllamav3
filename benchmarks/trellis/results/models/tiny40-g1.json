@@ -1,0 +1,265 @@
+{
+  "board": 1,
+  "columns": 2048,
+  "driver": "bf0cd70f024fb6e8bcd24a9877d34146dd0ab9f16a5187be7433800cc6c54bc3",
+  "identical": true,
+  "model": "tiny",
+  "order": [
+    "vanilla",
+    "whole",
+    "whole",
+    "vanilla"
+  ],
+  "quality": {
+    "01-whole": {
+      "baseline": {
+        "nll": 2.037622503253618,
+        "perplexity": 7.672346518864595,
+        "target_log_probs": "622c32f3feced303773491433ef57d3fb16b1e4a49de056470f3fdc7c8cf820f"
+      },
+      "candidate": {
+        "nll": 2.037622503253618,
+        "perplexity": 7.672346518864595,
+        "target_log_probs": "622c32f3feced303773491433ef57d3fb16b1e4a49de056470f3fdc7c8cf820f"
+      },
+      "different_logit_rows": [],
+      "files": [
+        {
+          "README.md": "c0d498c0a79ea7ce201c55cbdc36c59c2e26ea1656abbe13c815d8b69e70b6c9",
+          "config.json": "e5947cfb855d20c0a8b61aa98a9d3f651ded860d636855b6f4a952b9d946ba10",
+          "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+          "model.safetensors": "65942098b9398da0078038e28e87442b78de80264a740068d28bfffe89fbacb7",
+          "quantization_config.json": "c79f9f6b5e4e076078badbda4f49f4f7c58ae3448171266ab04c93498284e023",
+          "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+          "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+          "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+          "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+        },
+        {
+          "README.md": "c0d498c0a79ea7ce201c55cbdc36c59c2e26ea1656abbe13c815d8b69e70b6c9",
+          "config.json": "e5947cfb855d20c0a8b61aa98a9d3f651ded860d636855b6f4a952b9d946ba10",
+          "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+          "model.safetensors": "65942098b9398da0078038e28e87442b78de80264a740068d28bfffe89fbacb7",
+          "quantization_config.json": "c79f9f6b5e4e076078badbda4f49f4f7c58ae3448171266ab04c93498284e023",
+          "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+          "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+          "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+          "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+        }
+      ],
+      "length": 2048,
+      "logits_checked": 6553600000,
+      "predictions": 204700,
+      "reader": {
+        "arch": "gfx1201",
+        "cuda": null,
+        "device": "AMD Radeon AI PRO R9700",
+        "extension": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+        "hip": "7.15.26333",
+        "override": null,
+        "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+        "torch": "2.11.0+rocm10.0.0"
+      },
+      "rows": 100,
+      "tokens": "0a4795043114201db7d65d9ca60d09442bc25f6327ffa7b08bc86cff20969660",
+      "vocab": 32000
+    }
+  },
+  "rate": "4",
+  "reader": "vanilla",
+  "records": [
+    {
+      "bits": 4.0,
+      "board": {
+        "max_gap_s": 0.37761614995542914,
+        "samples": 1163,
+        "watt_hours": 19.705681148887063
+      },
+      "columns": 2048,
+      "converter": "a76bc4846aec8094c6a0d5d51a8bee9b8162cf612bfaa7c0d86a0b1459a28d9e",
+      "elapsed_s": 292.47974687896203,
+      "environment": {
+        "arch": "gfx1201",
+        "cuda": null,
+        "device": "AMD Radeon AI PRO R9700",
+        "extension": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+        "hip": "7.15.26333",
+        "override": null,
+        "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+        "torch": "2.11.0+rocm10.0.0"
+      },
+      "files": {
+        "README.md": "c0d498c0a79ea7ce201c55cbdc36c59c2e26ea1656abbe13c815d8b69e70b6c9",
+        "config.json": "e5947cfb855d20c0a8b61aa98a9d3f651ded860d636855b6f4a952b9d946ba10",
+        "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+        "model.safetensors": "65942098b9398da0078038e28e87442b78de80264a740068d28bfffe89fbacb7",
+        "quantization_config.json": "c79f9f6b5e4e076078badbda4f49f4f7c58ae3448171266ab04c93498284e023",
+        "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+        "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+        "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+      },
+      "folder": "00-vanilla",
+      "index": 0,
+      "max_module": null,
+      "peak_bytes": 2742712832,
+      "rates": {
+        "4.0": 968884224,
+        "6.0": 65536000
+      },
+      "recipe": null,
+      "rows": 250,
+      "source_config": "7ef24df4204405995b8a3936355171b0d80f64fc3bc0ca5991158eaa5c75de50",
+      "source_weights": "9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4",
+      "tag": "vanilla",
+      "tensor_count": 666,
+      "tensor_manifest": "c02116e2f811a962800e2903e690677125daa514a307bcb278b8f60345b177bd"
+    },
+    {
+      "bits": 4.0,
+      "board": {
+        "max_gap_s": 0.36890200804919004,
+        "samples": 1292,
+        "watt_hours": 18.475335134095545
+      },
+      "columns": 2048,
+      "converter": "a76bc4846aec8094c6a0d5d51a8bee9b8162cf612bfaa7c0d86a0b1459a28d9e",
+      "elapsed_s": 324.93889749300433,
+      "environment": {
+        "arch": "gfx1201",
+        "cuda": null,
+        "device": "AMD Radeon AI PRO R9700",
+        "extension": "298be3190bbbd92888d68db27f969897c41fcd5746e4784f8c5b56170ecbe0d0",
+        "hip": "7.15.26333",
+        "override": null,
+        "quantize_py": "65ac545f69ffb113f0090265af9f951245aa104cad0973b59eadc920e571407e",
+        "torch": "2.11.0+rocm10.0.0"
+      },
+      "files": {
+        "README.md": "c0d498c0a79ea7ce201c55cbdc36c59c2e26ea1656abbe13c815d8b69e70b6c9",
+        "config.json": "e5947cfb855d20c0a8b61aa98a9d3f651ded860d636855b6f4a952b9d946ba10",
+        "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+        "model.safetensors": "65942098b9398da0078038e28e87442b78de80264a740068d28bfffe89fbacb7",
+        "quantization_config.json": "c79f9f6b5e4e076078badbda4f49f4f7c58ae3448171266ab04c93498284e023",
+        "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+        "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+        "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+      },
+      "folder": "01-whole",
+      "index": 1,
+      "max_module": null,
+      "peak_bytes": 2742712832,
+      "rates": {
+        "4.0": 968884224,
+        "6.0": 65536000
+      },
+      "recipe": null,
+      "rows": 250,
+      "source_config": "7ef24df4204405995b8a3936355171b0d80f64fc3bc0ca5991158eaa5c75de50",
+      "source_weights": "9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4",
+      "tag": "whole",
+      "tensor_count": 666,
+      "tensor_manifest": "c02116e2f811a962800e2903e690677125daa514a307bcb278b8f60345b177bd"
+    },
+    {
+      "bits": 4.0,
+      "board": {
+        "max_gap_s": 0.34281782299513,
+        "samples": 1090,
+        "watt_hours": 18.2601827440737
+      },
+      "columns": 2048,
+      "converter": "a76bc4846aec8094c6a0d5d51a8bee9b8162cf612bfaa7c0d86a0b1459a28d9e",
+      "elapsed_s": 273.9477265080204,
+      "environment": {
+        "arch": "gfx1201",
+        "cuda": null,
+        "device": "AMD Radeon AI PRO R9700",
+        "extension": "298be3190bbbd92888d68db27f969897c41fcd5746e4784f8c5b56170ecbe0d0",
+        "hip": "7.15.26333",
+        "override": null,
+        "quantize_py": "65ac545f69ffb113f0090265af9f951245aa104cad0973b59eadc920e571407e",
+        "torch": "2.11.0+rocm10.0.0"
+      },
+      "files": {
+        "README.md": "c0d498c0a79ea7ce201c55cbdc36c59c2e26ea1656abbe13c815d8b69e70b6c9",
+        "config.json": "e5947cfb855d20c0a8b61aa98a9d3f651ded860d636855b6f4a952b9d946ba10",
+        "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+        "model.safetensors": "65942098b9398da0078038e28e87442b78de80264a740068d28bfffe89fbacb7",
+        "quantization_config.json": "c79f9f6b5e4e076078badbda4f49f4f7c58ae3448171266ab04c93498284e023",
+        "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+        "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+        "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+      },
+      "folder": "02-whole",
+      "index": 2,
+      "max_module": null,
+      "peak_bytes": 2742712832,
+      "rates": {
+        "4.0": 968884224,
+        "6.0": 65536000
+      },
+      "recipe": null,
+      "rows": 250,
+      "source_config": "7ef24df4204405995b8a3936355171b0d80f64fc3bc0ca5991158eaa5c75de50",
+      "source_weights": "9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4",
+      "tag": "whole",
+      "tensor_count": 666,
+      "tensor_manifest": "c02116e2f811a962800e2903e690677125daa514a307bcb278b8f60345b177bd"
+    },
+    {
+      "bits": 4.0,
+      "board": {
+        "max_gap_s": 0.5240173439960927,
+        "samples": 1156,
+        "watt_hours": 19.64502304849269
+      },
+      "columns": 2048,
+      "converter": "a76bc4846aec8094c6a0d5d51a8bee9b8162cf612bfaa7c0d86a0b1459a28d9e",
+      "elapsed_s": 290.48885854898253,
+      "environment": {
+        "arch": "gfx1201",
+        "cuda": null,
+        "device": "AMD Radeon AI PRO R9700",
+        "extension": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+        "hip": "7.15.26333",
+        "override": null,
+        "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+        "torch": "2.11.0+rocm10.0.0"
+      },
+      "files": {
+        "README.md": "c0d498c0a79ea7ce201c55cbdc36c59c2e26ea1656abbe13c815d8b69e70b6c9",
+        "config.json": "e5947cfb855d20c0a8b61aa98a9d3f651ded860d636855b6f4a952b9d946ba10",
+        "generation_config.json": "eb2d264819d797a5ccbd6bb45430d9017d38a4e21c54ca8400851aa0a6f1e9c4",
+        "model.safetensors": "65942098b9398da0078038e28e87442b78de80264a740068d28bfffe89fbacb7",
+        "quantization_config.json": "c79f9f6b5e4e076078badbda4f49f4f7c58ae3448171266ab04c93498284e023",
+        "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+        "tokenizer.json": "bcd04f0eadf90287bd26e1a183ac487d8a141b09b06aecb7725bbdd343640f2e",
+        "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "tokenizer_config.json": "f514e7c3008881b6ba7e6a0cdb44c71ce47dc335920dac143ae7bc788197e53a"
+      },
+      "folder": "03-vanilla",
+      "index": 3,
+      "max_module": null,
+      "peak_bytes": 2742712832,
+      "rates": {
+        "4.0": 968884224,
+        "6.0": 65536000
+      },
+      "recipe": null,
+      "rows": 250,
+      "source_config": "7ef24df4204405995b8a3936355171b0d80f64fc3bc0ca5991158eaa5c75de50",
+      "source_weights": "9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4",
+      "tag": "vanilla",
+      "tensor_count": 666,
+      "tensor_manifest": "c02116e2f811a962800e2903e690677125daa514a307bcb278b8f60345b177bd"
+    }
+  ],
+  "revisions": {
+    "vanilla": "813d9d3f13379770e260b9178a465fcb75ddf6fc",
+    "whole": "eac361121b90e7bf91884a7ec578448b838cf787"
+  },
+  "rows": 250
+}

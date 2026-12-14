@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "1": {
+      "fitted_scales": 9,
+      "max": 1.0440548498570699,
+      "min": 1.042610057355605,
+      "sample_sequences": 12,
+      "weight": "0a5b771cc9fc6918662a2eab64d821414b49c5ec355f3323d5d17e015b218fc3"
+    },
+    "4096": {
+      "fitted_scales": 1,
+      "max": 1.3984247612602998,
+      "min": 1.3984247612602998,
+      "sample_sequences": 1,
+      "weight": "032f9ffcbde20d572399980d2a72e927e2bd4203b497fef424189b262de38032"
+    },
+    "7": {
+      "fitted_scales": 25,
+      "max": 0.7545234536332257,
+      "min": 0.7539057835809072,
+      "sample_sequences": 50,
+      "weight": "cc66988c5287f930c1aa787ed532359a0f7dcb913fbea98601d9b768017313ab"
+    }
+  },
+  "environment": {
+    "arch": "gfx1201",
+    "cuda": null,
+    "device": "AMD Radeon AI PRO R9700",
+    "extension": "b9aeac3c1756039a9c61dfd17830674876e4d20be30a0cbbbdb84cdd275e935d",
+    "hip": "7.15.26333",
+    "override": null,
+    "quantize_py": "b1f3656dc61e59b1a9d5538054ddb517c7f7c71a2efde153a8d4b6a515e848b5",
+    "torch": "2.11.0+rocm10.0.0"
+  },
+  "repeats": 64
+}

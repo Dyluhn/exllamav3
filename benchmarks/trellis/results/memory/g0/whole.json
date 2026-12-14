@@ -1,0 +1,168 @@
+{
+  "cases": {
+    "1": {
+      "checks": {
+        "error": 0.246558887647325,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "50a88fe3adc059d75a5619639ddcdd9ca08fa3a3a4a830beb5c4d178f8a2ca18",
+          "svh": "2e6db3339ee41e78499b9da07dc973e9d1dc77676ad502f2492bf624e0676c35",
+          "trellis": "076caf3663ee78115d6b4c726b28208083ed370551e060765825521af10782e8"
+        },
+        "reconstruction": "125433dd43c5de9b287985ef00d3e4717787c6b4afbe2f7131cced191ff189c9"
+      },
+      "peak": 68211200,
+      "released": 33554944
+    },
+    "1.5": {
+      "checks": {
+        "error": 0.12216649496396621,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "8a42241abe6f2830ce11b8033f7186a05135e4404ea072905db0cbc8ab666515",
+          "svh": "c027259ab5ea02d939a9c0c352c07dc1b98f788c641262923f5a1c8367883168",
+          "trellis": "bcf8c662d92452ad421695f2f44edefd9ed5ce9dd01d7fb335cf3b325d189408"
+        },
+        "reconstruction": "5d18d3ea40f7e61bcf91558bec27cff7d15e27b8fd38b0d29043629d913d46d7"
+      },
+      "peak": 2199769088,
+      "released": 2164260864
+    },
+    "2": {
+      "checks": {
+        "error": 0.06027597066567503,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "0515a62b53022f0a91c240a27f568f25c218703d635108567597562900ad20ed",
+          "svh": "969934257040c58152dcfc77dca2e745b4e692f74f837876d225e64de9a4455f",
+          "trellis": "ebc424826af0cf284351a2ff01ef6d95de4f774f09b5b3984f8c62b6264e22c1"
+        },
+        "reconstruction": "454c0138a53bf0bd1f082e2372c578afab61b4d7746fa39b85dff302e943d903"
+      },
+      "peak": 68211200,
+      "released": 33554944
+    },
+    "2.5": {
+      "checks": {
+        "error": 0.03028337966173398,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "31a60ab4e237833d74281adc40af6c05e4622d9387ed9874fdd95f4581864428",
+          "svh": "01a31ba74a7d276f1c32de894b3404318c2a0bd15cb739cc8b59757257c69886",
+          "trellis": "a0632e6dfd0eb5cdb9d3de6805f1c2495b8051c54e95039e196a58b2a0cf1890"
+        },
+        "reconstruction": "e0f0729a47383eeddb4218d0d679121730648e24f7b65e855743f29f3d478319"
+      },
+      "peak": 1117638656,
+      "released": 1082130432
+    },
+    "3": {
+      "checks": {
+        "error": 0.015199494763199744,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "d89e8882f1a08c2d4d0bf8f4526ae58084213f98b4a113d89d6f953899d6ad51",
+          "svh": "30d121e6ecae436cca694c771c6416c68811a0e0b40f6bfacd09bb9b8616d2fc",
+          "trellis": "0b03ab1268193006c2e9b87974d10a380ee7bbc1ab041c4f7c3ebc337c03f5b0"
+        },
+        "reconstruction": "341a62163fb1ee9c372df1f901bdc90ad33a52ef9bfa13c3dd23762f03762748"
+      },
+      "peak": 101765632,
+      "released": 67109376
+    },
+    "3.5": {
+      "checks": {
+        "error": 0.007683892827847226,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "0f90242466402fd67d8a7753e7d36769262702b1c79349e871818fd6fa2f53d5",
+          "svh": "b28eb4201c4fbe658be4b88e395390f2141e88ed02a52679d8823554ec1674ea",
+          "trellis": "8385d4075453972773751bd53661004bd455efcbaebc163c89299b6203c7dd11"
+        },
+        "reconstruction": "72d2210f0a4fd7ae21bbbd929e5166bf431a110ddb8ed26c4e302bbffae4a17e"
+      },
+      "peak": 576573440,
+      "released": 541065216
+    },
+    "4": {
+      "checks": {
+        "error": 0.003876110790308766,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "0b5e1775838817753f1daeeba1d562c29f66dc25465f6d361eba59dc34984c33",
+          "svh": "02f95412867b9ee485fd87d153cf64c406c8dfd9b62f690d8526b1d57e71a327",
+          "trellis": "c16acff810e80361829108e562e53aca0c7ce7e9e682e95f3826348b4102e673"
+        },
+        "reconstruction": "761104a621597ad9a8001c329c0704e66fcaeacfe5f5f00b7ca068d07b4b76a0"
+      },
+      "peak": 84988416,
+      "released": 50332160
+    },
+    "5": {
+      "checks": {
+        "error": 0.0009999136641553495,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "d1ab966a6908813e65a76216fa0ad655ca968b47c2f6cbd1de340f41ae86a7db",
+          "svh": "6741a021545f9837f5f80e2b0db6d5a97c889d2b61bb7733cce0d6c54752f242",
+          "trellis": "0da09366e714d5c1d47c68491c4a8d2bb091eb82aa5b947a8cd5b3fd16c7e857"
+        },
+        "reconstruction": "e6a104404cbfde87d5957ecf5f273e80362c37f54bdd1812107377664a0a1063"
+      },
+      "peak": 84988416,
+      "released": 50332160
+    },
+    "6": {
+      "checks": {
+        "error": 0.00026113509441565467,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "f05991ccc7dd056aaa7a9bc9920b55675a7e1b1400f75ef778b6fb98dba0e60d",
+          "svh": "08171101dcd8e960ff474a7e3c9e064021dded098ca630dacc9de372eb417892",
+          "trellis": "245e3dfdd7798c6867b1d69c4f505a88eb07a270220e931c5aa5572f10c7c2df"
+        },
+        "reconstruction": "5ed39498be7b0d8f8f9ac88569d85aa0b5c26d4050971a1febcf0fa017f49cf7"
+      },
+      "peak": 59822592,
+      "released": 25166336
+    },
+    "7": {
+      "checks": {
+        "error": 7.010333707833663e-05,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "849dd79f4cf37e6376c4f65f27a83d0fa4d8d0d2d21229d0ddca66539279648c",
+          "svh": "b45a738cc714fe36a2d40eb0717945afaa8426e84391b41db6a13ad9468814ce",
+          "trellis": "566171b6a8f4b4689ce722b133ed38c77f567f74b46fc5bdad8f731eec0ecbdd"
+        },
+        "reconstruction": "b1ea0be9d573fe302b0f5c65926f97e692c87ef302639f9ceb91876d0535be8c"
+      },
+      "peak": 43897344,
+      "released": 8389120
+    },
+    "8": {
+      "checks": {
+        "error": 1.8769896907642953e-05,
+        "fields": {
+          "mul1": "20feb8ff6dbb9b28746f70893914cd343f8a92629ad812923fb29772030dd082",
+          "suh": "7d865e9a3501b2c6e31f91b1c0b4ff04dbb666325d4c5ecfcd81e3096a4ee4bc",
+          "svh": "72058a38e6c5816c666c5a63eb54310f67944cbd00f640f12e7aed5eed3eabfe",
+          "trellis": "15c2e1947a89621aafa68d8dd45e0f8baecfd3d7770e72d3dcd80f608dc6cd75"
+        },
+        "reconstruction": "63dff059e8c917a46912fd2826dacc795067bc1de1912f6d40cbbb7f3c32eedb"
+      },
+      "peak": 41800192,
+      "released": 6291968
+    }
+  },
+  "environment": {
+    "arch": "gfx1201",
+    "cuda": null,
+    "device": "AMD Radeon AI PRO R9700",
+    "extension": "298be3190bbbd92888d68db27f969897c41fcd5746e4784f8c5b56170ecbe0d0",
+    "hip": "7.15.26333",
+    "override": null,
+    "quantize_py": "65ac545f69ffb113f0090265af9f951245aa104cad0973b59eadc920e571407e",
+    "torch": "2.11.0+rocm10.0.0"
+  }
+}
